@@ -1,6 +1,6 @@
 {
-  "guncelleme": "2026-12-16T01:45:00+03:00",
-  "mesaj": "İki site paketi ve yarının Kronika PDF'leri İndirilenler'de hazır.",
+  "guncelleme": "2026-12-16T01:58:00+03:00",
+  "mesaj": "DTM Merkez yayında. İki site paketi ve yarının Kronika PDF'leri İndirilenler'de hazır.",
   "metricool": {
     "ay": "Aralık",
     "kullanilan": 14,
@@ -13,13 +13,6 @@
     "siradaki": "16 Aralık: tanışma + Koridor Röportajı"
   },
   "bekleyen": [
-    {
-      "id": "merkez-yayin",
-      "baslik": "DTM Merkez'i yayınla ve telefona ekle",
-      "aciklama": "DTM-Panel'de 6'ya bas. Sonra telefonda dtm-merkez.netlify.app'i aç, Ana Ekrana Ekle.",
-      "son": "2026-12-16",
-      "komut": "durum"
-    },
     {
       "id": "site-yayin",
       "baslik": "Kulüp sitesini yayınla",
