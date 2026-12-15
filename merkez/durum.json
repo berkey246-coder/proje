@@ -1,21 +1,87 @@
 {
-  "guncelleme": "2026-12-16T01:40:00+03:00",
+  "guncelleme": "2026-12-16T01:45:00+03:00",
   "mesaj": "İki site paketi ve yarının Kronika PDF'leri İndirilenler'de hazır.",
-  "metricool": {"ay": "Aralık", "kullanilan": 14, "sinir": 20},
-  "kronika": {"sayi": "Sayı 1", "baslik": "İlk Anayasa, İlk Sayı", "yayin": "2027-01-20", "siradaki": "16 Aralık: tanışma + Koridor Röportajı"},
+  "metricool": {
+    "ay": "Aralık",
+    "kullanilan": 14,
+    "sinir": 20
+  },
+  "kronika": {
+    "sayi": "Sayı 1",
+    "baslik": "İlk Anayasa, İlk Sayı",
+    "yayin": "2027-01-20",
+    "siradaki": "16 Aralık: tanışma + Koridor Röportajı"
+  },
   "bekleyen": [
-    {"id": "site-yayin", "baslik": "Kulüp sitesini yayınla", "aciklama": "Canlı Arşiv, Günün Sorusu ve Hangisi Önce? hazır. Masaüstünde DTM-Panel'i aç, 1'e bas.", "son": "2026-12-16", "komut": "site"},
-    {"id": "kronika-yayin", "baslik": "Kronika sitesini yayınla", "aciklama": "Paket İndirilenler'de. DTM-Panel'de 2'ye bas.", "son": "2026-12-16", "komut": "kronika-site"},
-    {"id": "kronika-pdf-1216", "baslik": "Kronika görevlerini öğrencilere gönder", "aciklama": "4 PDF İndirilenler > Kronika-bu-hafta'da. Kulüp saatinden önce WhatsApp'tan at.", "son": "2026-12-16", "komut": "kronika-pdf"}
+    {
+      "id": "merkez-yayin",
+      "baslik": "DTM Merkez'i yayınla ve telefona ekle",
+      "aciklama": "DTM-Panel'de 6'ya bas. Sonra telefonda dtm-merkez.netlify.app'i aç, Ana Ekrana Ekle.",
+      "son": "2026-12-16",
+      "komut": "durum"
+    },
+    {
+      "id": "site-yayin",
+      "baslik": "Kulüp sitesini yayınla",
+      "aciklama": "Canlı Arşiv, Günün Sorusu ve Hangisi Önce? hazır. Masaüstünde DTM-Panel'i aç, 1'e bas.",
+      "son": "2026-12-16",
+      "komut": "site"
+    },
+    {
+      "id": "kronika-yayin",
+      "baslik": "Kronika sitesini yayınla",
+      "aciklama": "Paket İndirilenler'de. DTM-Panel'de 2'ye bas.",
+      "son": "2026-12-16",
+      "komut": "kronika-site"
+    },
+    {
+      "id": "kronika-pdf-1216",
+      "baslik": "Kronika görevlerini öğrencilere gönder",
+      "aciklama": "4 PDF İndirilenler > Kronika-bu-hafta'da. Kulüp saatinden önce WhatsApp'tan at.",
+      "son": "2026-12-16",
+      "komut": "kronika-pdf"
+    }
   ],
   "yaklasan": [
-    {"t": "2026-12-16T20:30", "baslik": "Tarihte Bu Hafta · 14–20 Aralık", "tur": "ig"},
-    {"t": "2026-12-17T19:00", "baslik": "Kim Bu? #1 · Halide Edib", "tur": "ig"},
-    {"t": "2026-12-18T19:00", "baslik": "Doğru mu, Yanlış mı? #1", "tur": "ig"},
-    {"t": "2026-12-18T19:05", "baslik": "Doğru mu, Yanlış mı? hikâye", "tur": "story"},
-    {"t": "2026-12-19T19:00", "baslik": "TYT Rota · 4. ünite (okunaklı)", "tur": "ig"},
-    {"t": "2026-12-20T19:00", "baslik": "Kaçırdıklarınız · 30 Kas–13 Ara", "tur": "ig"},
-    {"t": "2026-12-21T19:00", "baslik": "Tarihte Bu Hafta · 21–27 Aralık", "tur": "ig"},
-    {"t": "2026-12-23T19:00", "baslik": "TYT Rota · 5. ünite", "tur": "ig"}
+    {
+      "t": "2026-12-16T20:30",
+      "baslik": "Tarihte Bu Hafta · 14–20 Aralık",
+      "tur": "ig"
+    },
+    {
+      "t": "2026-12-17T19:00",
+      "baslik": "Kim Bu? #1 · Halide Edib",
+      "tur": "ig"
+    },
+    {
+      "t": "2026-12-18T19:00",
+      "baslik": "Doğru mu, Yanlış mı? #1",
+      "tur": "ig"
+    },
+    {
+      "t": "2026-12-18T19:05",
+      "baslik": "Doğru mu, Yanlış mı? hikâye",
+      "tur": "story"
+    },
+    {
+      "t": "2026-12-19T19:00",
+      "baslik": "TYT Rota · 4. ünite (okunaklı)",
+      "tur": "ig"
+    },
+    {
+      "t": "2026-12-20T19:00",
+      "baslik": "Kaçırdıklarınız · 30 Kas–13 Ara",
+      "tur": "ig"
+    },
+    {
+      "t": "2026-12-21T19:00",
+      "baslik": "Tarihte Bu Hafta · 21–27 Aralık",
+      "tur": "ig"
+    },
+    {
+      "t": "2026-12-23T19:00",
+      "baslik": "TYT Rota · 5. ünite",
+      "tur": "ig"
+    }
   ]
 }
