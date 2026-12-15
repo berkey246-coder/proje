@@ -1,80 +1,264 @@
 {
-  "guncelleme": "2026-12-16T01:58:00+03:00",
-  "mesaj": "DTM Merkez yayında. İki site paketi ve yarının Kronika PDF'leri İndirilenler'de hazır.",
-  "metricool": {
-    "ay": "Aralık",
-    "kullanilan": 14,
-    "sinir": 20
-  },
-  "kronika": {
-    "sayi": "Sayı 1",
-    "baslik": "İlk Anayasa, İlk Sayı",
-    "yayin": "2027-01-20",
-    "siradaki": "16 Aralık: tanışma + Koridor Röportajı"
-  },
-  "bekleyen": [
+ "guncelleme": "2026-12-16T02:05:00+03:00",
+ "mesaj": "Her işin içine dosyaları, önizlemeleri ve ilgili Claude işinin bağlantısını koydum.",
+ "metricool": {
+  "ay": "Aralık",
+  "kullanilan": 14,
+  "sinir": 20
+ },
+ "kronika": {
+  "sayi": "Sayı 1",
+  "baslik": "İlk Anayasa, İlk Sayı",
+  "yayin": "2027-01-20",
+  "siradaki": "16 Aralık: tanışma + Koridor Röportajı"
+ },
+ "bekleyen": [
+  {
+   "id": "site-yayin",
+   "baslik": "Kulüp sitesini yayınla",
+   "aciklama": "Canlı Arşiv, Günün Sorusu ve Hangisi Önce? hazır. Masaüstünde DTM-Panel'i aç, 1'e bas.",
+   "son": "2026-12-16",
+   "komut": "site",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+   "dosyalar": [
     {
-      "id": "site-yayin",
-      "baslik": "Kulüp sitesini yayınla",
-      "aciklama": "Canlı Arşiv, Günün Sorusu ve Hangisi Önce? hazır. Masaüstünde DTM-Panel'i aç, 1'e bas.",
-      "son": "2026-12-16",
-      "komut": "site"
-    },
-    {
-      "id": "kronika-yayin",
-      "baslik": "Kronika sitesini yayınla",
-      "aciklama": "Paket İndirilenler'de. DTM-Panel'de 2'ye bas.",
-      "son": "2026-12-16",
-      "komut": "kronika-site"
-    },
-    {
-      "id": "kronika-pdf-1216",
-      "baslik": "Kronika görevlerini öğrencilere gönder",
-      "aciklama": "4 PDF İndirilenler > Kronika-bu-hafta'da. Kulüp saatinden önce WhatsApp'tan at.",
-      "son": "2026-12-16",
-      "komut": "kronika-pdf"
+     "ad": "Şu anki site",
+     "url": "https://dijitaltarihmedya.netlify.app",
+     "tip": "link"
     }
-  ],
-  "yaklasan": [
+   ]
+  },
+  {
+   "id": "kronika-yayin",
+   "baslik": "Kronika sitesini yayınla",
+   "aciklama": "Paket İndirilenler'de. DTM-Panel'de 2'ye bas.",
+   "son": "2026-12-16",
+   "komut": "kronika-site",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
+   "dosyalar": [
     {
-      "t": "2026-12-16T20:30",
-      "baslik": "Tarihte Bu Hafta · 14–20 Aralık",
-      "tur": "ig"
-    },
-    {
-      "t": "2026-12-17T19:00",
-      "baslik": "Kim Bu? #1 · Halide Edib",
-      "tur": "ig"
-    },
-    {
-      "t": "2026-12-18T19:00",
-      "baslik": "Doğru mu, Yanlış mı? #1",
-      "tur": "ig"
-    },
-    {
-      "t": "2026-12-18T19:05",
-      "baslik": "Doğru mu, Yanlış mı? hikâye",
-      "tur": "story"
-    },
-    {
-      "t": "2026-12-19T19:00",
-      "baslik": "TYT Rota · 4. ünite (okunaklı)",
-      "tur": "ig"
-    },
-    {
-      "t": "2026-12-20T19:00",
-      "baslik": "Kaçırdıklarınız · 30 Kas–13 Ara",
-      "tur": "ig"
-    },
-    {
-      "t": "2026-12-21T19:00",
-      "baslik": "Tarihte Bu Hafta · 21–27 Aralık",
-      "tur": "ig"
-    },
-    {
-      "t": "2026-12-23T19:00",
-      "baslik": "TYT Rota · 5. ünite",
-      "tur": "ig"
+     "ad": "Dijital dergi önizlemesi",
+     "url": "https://claude.ai/artifact/WoH1m7Ed9XDDev6TiZFGU3",
+     "tip": "link"
     }
-  ]
+   ]
+  },
+  {
+   "id": "kronika-pdf-1216",
+   "baslik": "Kronika görevlerini öğrencilere gönder",
+   "aciklama": "Kulüp saatinden önce her öğrenciye kendi PDF'ini WhatsApp'tan at. PDF'ler aşağıda; dokununca açılır, oradan paylaşabilirsin.",
+   "son": "2026-12-16",
+   "komut": "kronika-pdf",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
+   "dosyalar": [
+    {
+     "ad": "Kamera · Genel Yayın Yönetmeni",
+     "url": "https://drive.google.com/file/d/1uE7PSXB4ptpcw9-dVPbar3SfpA92fOxc/view",
+     "tip": "pdf"
+    },
+    {
+     "ad": "Muhabir",
+     "url": "https://drive.google.com/file/d/1E3A3d7VgA08aX24EzAw8XdG6AYs6Uijw/view",
+     "tip": "pdf"
+    },
+    {
+     "ad": "Çetele",
+     "url": "https://drive.google.com/file/d/161pMKY8FIhcYUoyrrr0wFE4r8Yby4KUd/view",
+     "tip": "pdf"
+    },
+    {
+     "ad": "İzin listesi",
+     "url": "https://drive.google.com/file/d/1aXa3JlVxwFwLl-eceumzitnqX9N8aGOV/view",
+     "tip": "pdf"
+    },
+    {
+     "ad": "Bu haftanın tüm PDF'leri (klasör)",
+     "url": "https://drive.google.com/drive/folders/1hpxg7GVxfPWxyBtctEeceT1iB23PiwDY",
+     "tip": "klasor"
+    },
+    {
+     "ad": "Etkileşimli görev formu",
+     "url": "https://claude.ai/artifact/Gnp9j2kT4KnEbcK7i32Dct",
+     "tip": "link"
+    }
+   ],
+   "mesaj": "Merhaba! Kronika'da bu haftaki görevin ekteki PDF'te. Yarın kulüp saatinde başlıyoruz. Bitirince PDF'in sonundaki kalıbı doldurup bana WhatsApp'tan yaz. Berke Hoca"
+  },
+  {
+   "id": "klipler-1217",
+   "baslik": "Çekilen klipleri Claude'a gönder",
+   "aciklama": "Koridor Röportajı klipleri ve Tarih Molası #2 çekimi gelince Claude'a at; kurgulayıp planlasın.",
+   "son": "2026-12-17",
+   "komut": "klip",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T"
+  }
+ ],
+ "yaklasan": [
+  {
+   "t": "2026-12-16T19:00",
+   "baslik": "Hayali Röportaj · Evliya Çelebi",
+   "tur": "reel",
+   "video": "https://static.metricool.com/planner/202612/7503631-file-6928225451253422690.mp4",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
+   "metin": "Kronika muhabirimiz 17. yüzyıla gitti ve Evliya Çelebi'ye 6 soru sordu! Instagram Reels + YouTube Shorts."
+  },
+  {
+   "t": "2026-12-16T20:30",
+   "baslik": "Tarihte Bu Hafta · 14–20 Aralık",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-9972366280673300808.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-18125532349430988587.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-12802674866358054967.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-6142225940087199858.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-5710733535619294198.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-12070721765826969069.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-7447459177493000564.jpeg"
+   ],
+   "metin": "Amundsen, Boston Çay Partisi, Şeb-i Arûs, Verdun, Anafartalar tahliyesi..."
+  },
+  {
+   "t": "2026-12-17T19:00",
+   "baslik": "Kim Bu? #1 · Halide Edib",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-17581994130023711010.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-11414723845669635901.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-6922540483918403492.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-9886372440772153310.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-7033781522274917628.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-12632822565014346086.jpeg"
+   ],
+   "metin": "4 ipucu, 1 tarih kişiliği. Kaçıncı ipucunda bildin?"
+  },
+  {
+   "t": "2026-12-18T19:00",
+   "baslik": "Doğru mu, Yanlış mı? #1",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-9581734621806283352.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-644887935311526802.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-2278022455854702227.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-17480302053958009731.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-16826940485484889263.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-3404131998733112663.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-18164566233575486224.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-6534647506201430852.jpeg"
+   ],
+   "metin": "5 tarih efsanesi, 5 cevap. Önce tahmin et, sonra kaydır."
+  },
+  {
+   "t": "2026-12-18T19:05",
+   "baslik": "Doğru mu, Yanlış mı? hikâye",
+   "tur": "story",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-5375872550191598179.jpeg"
+   ]
+  },
+  {
+   "t": "2026-12-19T19:00",
+   "baslik": "TYT Rota · 4. ünite (okunaklı)",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "medya": [
+    "https://static.metricool.com/planner/202611/7503631-file-13376816563894678784.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-1512599294328898448.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-3025092732230482324.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-1423937224518763944.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-17203648447513124156.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-15203088240863452707.jpeg"
+   ],
+   "metin": "İlk ve Orta Çağlarda Türk Dünyası, 19 kart."
+  },
+  {
+   "t": "2026-12-20T19:00",
+   "baslik": "Kaçırdıklarınız · 30 Kas–13 Ara",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-730268255705564649.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-10574286841721034902.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-12071120713674343924.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-10568839759648839714.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-14937909254655992075.jpeg",
+    "https://static.metricool.com/planner/202611/7503631-file-1469354685410761677.jpeg"
+   ],
+   "metin": "İki haftanın 14 olayı tek kaydırmada."
+  },
+  {
+   "t": "2026-12-21T19:00",
+   "baslik": "Tarihte Bu Hafta · 21–27 Aralık",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-2722720589444961276.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-7373871512247517555.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-11690937504951258391.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-8923849039613405274.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-15917599890899503208.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-2126428501189317272.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-13862266459462269140.jpeg"
+   ],
+   "metin": "Sarıkamış, Kanun-i Esasi, Mustafa Kemal Ankara'da..."
+  },
+  {
+   "t": "2026-12-23T19:00",
+   "baslik": "TYT Rota · 5. ünite",
+   "tur": "ig",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "medya": [
+    "https://static.metricool.com/planner/202612/7503631-file-3030720592502561678.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-14144025602838257553.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-14579662171987944844.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-3265556185005638427.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-17076320179603645344.jpeg",
+    "https://static.metricool.com/planner/202612/7503631-file-12458803905174869050.jpeg"
+   ],
+   "metin": "İslam Medeniyetinin Doğuşu, 19 kart."
+  },
+  {
+   "t": "2026-12-24T19:00",
+   "baslik": "Hayali Röportaj · Barbaros Hayreddin",
+   "tur": "reel",
+   "video": "https://static.metricool.com/planner/202612/7503631-file-690462657040669603.mp4",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
+   "metin": "Kronika muhabirimiz denizlere açıldı. Reels + Shorts."
+  }
+ ],
+ "projeler": [
+  {
+   "ad": "Kronika sistemi",
+   "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
+   "durum": "Kendi işliyor · Salı 18.35"
+  },
+  {
+   "ad": "Paylaşım akışı (TBH, TYT Rota)",
+   "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "durum": "Kendi işliyor · Pazartesi 10.13"
+  },
+  {
+   "ad": "Hızlı seriler ve site güncellemesi",
+   "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+   "durum": "Kendi işliyor · Salı 17.37"
+  },
+  {
+   "ad": "Röportaj ve kulüp videoları",
+   "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
+   "durum": "Senden klip bekliyor"
+  },
+  {
+   "ad": "YouTube sınıf sınıf seri",
+   "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQPZHV9QmJjVqmq38Lu3oYtc",
+   "durum": "Çalışıyor"
+  },
+  {
+   "ad": "DTM Merkez",
+   "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQGKAELvbLxCnWJfyRpi8JGT",
+   "durum": "Her sabah 07.38 güncellenir"
+  }
+ ]
 }
