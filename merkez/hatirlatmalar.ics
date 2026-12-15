@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DTM Merkez//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DTM Merkez
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Istanbul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kronika-pdf@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261222T193000
+DURATION:PT20M
+SUMMARY:DTM · Kronika PDF'lerini gönder
+DESCRIPTION:4 öğrenciye haftalık görev PDF'lerini WhatsApp'tan at. Me
+ rkez'de Başlat'a dokun.\nAç: https://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+RRULE:FREQ=WEEKLY;BYDAY=TU
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Kronika PDF'lerini gönder
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cevaplar@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261216T170000
+DURATION:PT20M
+SUMMARY:DTM · Öğrenci cevaplarını Claude'a ilet
+DESCRIPTION:WhatsApp'tan gelen Kronika malzemelerini Claude'a at.\nAç: h
+ ttps://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+RRULE:FREQ=WEEKLY;BYDAY=WE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Öğrenci cevaplarını Claude'a ilet
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ozet@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261221T091500
+DURATION:PT20M
+SUMMARY:DTM · Haftalık özet geldi
+DESCRIPTION:Claude'un Pazartesi özetine göz at.\nAç: https://dtm-merke
+ z.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+RRULE:FREQ=WEEKLY;BYDAY=MO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Haftalık özet geldi
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:site@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20270104T180000
+DURATION:PT20M
+SUMMARY:DTM · Kulüp sitesini yayınla
+DESCRIPTION:DTM-Panel'de 1'e bas.\nAç: https://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+RRULE:FREQ=MONTHLY;BYDAY=1MO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Kulüp sitesini yayınla
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulten@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261228T180000
+DURATION:PT20M
+SUMMARY:DTM · Bülten mailini onayla
+DESCRIPTION:Aylık DTM Bülten maili hazır\, tek tuşla gönder.\nAç: h
+ ttps://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+RRULE:FREQ=MONTHLY;BYDAY=-1MO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Bülten mailini onayla
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kronika-sayi@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20270120T090000
+DURATION:PT20M
+SUMMARY:KRONİKA Sayı 1 yayında
+DESCRIPTION:İlk Anayasa\, İlk Sayı.\nAç: https://dtm-merkez.netlify.a
+ pp/
+URL:https://dtm-merkez.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KRONİKA Sayı 1 yayında
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-ba817447e2@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261216T083000
+DURATION:PT20M
+SUMMARY:DTM · Kulüp sitesini yayınla
+DESCRIPTION:Canlı Arşiv\, Günün Sorusu ve Hangisi Önce? hazır. Masa
+ üstünde DTM-Panel'i aç\, 1'e bas.\nAç: https://dtm-merkez.netlify.app
+ /
+URL:https://dtm-merkez.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Kulüp sitesini yayınla
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-d214b782c0@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261216T083000
+DURATION:PT20M
+SUMMARY:DTM · Kronika sitesini yayınla
+DESCRIPTION:Paket İndirilenler'de. DTM-Panel'de 2'ye bas.\nAç: https://
+ dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Kronika sitesini yayınla
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-51fbec6c84@dtm-merkez
+DTSTAMP:20261215T223419Z
+DTSTART;TZID=Europe/Istanbul:20261216T083000
+DURATION:PT20M
+SUMMARY:DTM · Kronika görevlerini öğrencilere gönder
+DESCRIPTION:4 PDF İndirilenler > Kronika-bu-hafta'da. Kulüp saatinden 
+ önce WhatsApp'tan at.\nAç: https://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Kronika görevlerini öğrencilere gönder
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
