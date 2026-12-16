@@ -1,6 +1,27 @@
 {
-"guncelleme": "2026-12-16T10:27",
+"guncelleme": "2026-12-16T10:52",
 "koleksiyonlar": [
+{
+"id": "gunluk-16-aralik",
+"baslik": "Bugün yapılacaklar · 16 Aralık",
+"seri": "Günlük plan",
+"tarih": "2026-12-16",
+"tur": "pdf",
+"durum": "Bugün",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQKuC921N3bEUmrVrpQqDqTM",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/gunluk-16-aralik/01.jpg",
+"k": "merkez/galeri/gunluk-16-aralik/t01.jpg",
+"w": 494,
+"h": 1352,
+"ad": "Sayfa 1"
+}
+],
+"pdf": "merkez/galeri/gunluk-16-aralik/belge.pdf",
+"eklendi": "2026-12-16T10:52"
+},
 {
 "id": "yt-10-1-1",
 "baslik": "Türkistan'dan Türkiye'ye Askerî Mücadeleler",
