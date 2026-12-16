@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-16T09:40",
+"guncelleme": "2026-12-16T09:42",
 "koleksiyonlar": [
 {
 "id": "kronika-haftalik-1216",
@@ -21,7 +21,7 @@
 "tur": "gorsel",
 "durum": "Planlandı · 17 Ara 19.00",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
-"metin": "# Kim Bu? #1 · Halide Edib Adıvar (6 kart, 1080x1350)\n\n**Açıklama:**\n4 ipucu, 1 tarih kişiliği. Her kartta ipucu biraz daha kolaylaşıyor. 🕵️\nKaçıncı ipucunda bildin? Yorumlara 1, 2, 3 ya da 4 yaz! Sıradaki \"Kim Bu?\" için kimi istersiniz?\n\n#tarih #kimbu #halideedibadıvar #millimücadele #türkedebiyatı #dijitaltarihmedya\n\n**Not:** Cevap kartında şimdilik \"HE\" monogramı var (Wikimedia o akşam fotoğraf indirmeyi engelledi, 429).\nTelif süresi dolmuş bir Halide Edib fotoğrafı eklenirse `kaynak/halide-edib.json` içine `\"foto\": \"/yol/foto.jpg\"` yazıp\n`python3 kaynak/kimbu.py kaynak/halide-edib.json` ile yeniden üretilir.\n\n**Seri nasıl sürer:** Her bölüm için yeni bir json (no, ipuclari, isim, unvan, ozet) yeter; renderer aynı.\nDoğrulanan bilgiler: 1901 Üsküdar Amerikan Kız Koleji ilk Müslüman mezun; 1919 Sultanahmet mitingi konuşması;\nMillî Mücadele'de rütbe, \"Halide Onbaşı\"; Sinekli Bakkal önce İngilizce (The Clown and His Daughter, 1935).",
+"metin": "Açıklama:\n4 ipucu, 1 tarih kişiliği. Her kartta ipucu biraz daha kolaylaşıyor. 🕵️\nKaçıncı ipucunda bildin? Yorumlara 1, 2, 3 ya da 4 yaz! Sıradaki \"Kim Bu?\" için kimi istersiniz?\n\n\nNot: Cevap kartında şimdilik \"HE\" monogramı var (Wikimedia o akşam fotoğraf indirmeyi engelledi, 429).\nTelif süresi dolmuş bir Halide Edib fotoğrafı eklenirse `kaynak/halide-edib.json` içine `\"foto\": \"/yol/foto.jpg\"` yazıp\n`python3 kaynak/kimbu.py kaynak/halide-edib.json` ile yeniden üretilir.\n\nSeri nasıl sürer: Her bölüm için yeni bir json (no, ipuclari, isim, unvan, ozet) yeter; renderer aynı.\nDoğrulanan bilgiler: 1901 Üsküdar Amerikan Kız Koleji ilk Müslüman mezun; 1919 Sultanahmet mitingi konuşması;\nMillî Mücadele'de rütbe, \"Halide Onbaşı\"; Sinekli Bakkal önce İngilizce (The Clown and His Daughter, 1935).",
 "ogeler": [
 {
 "tip": "img",
@@ -81,7 +81,7 @@
 "tur": "gorsel",
 "durum": "Planlandı · 18 Ara 19.00 + hikâye",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
-"metin": "# Doğru mu, Yanlış mı? #1 · Tarih Efsaneleri (12 kart, 1080x1350)\n\n**Açıklama:**\nOrta Çağ'da herkes Dünya'yı düz mü sanıyordu? Einstein gerçekten matematikten kaldı mı? 🤔\n5 tarih efsanesi, 5 cevap. Önce tahmin et, sonra kaydır. Kaç tanesini bildin? Skorunu yorumlara yaz, arkadaşını etiketle! 👇\n\n#tarih #doğrumuyanlışmı #tarihefsaneleri #bilgi #tarihbilgisi #tyt #ayt #dijitaltarihmedya\n\n**Kartlar:** dy-01 … dy-12 (sırayla). Önerilen saat: hafta içi 19.00–20.30 (TBH/TYT Rota ile çakışmayacak bir gün).\n\n**Kaynak notu (doğrulandı, 15 Aralık 2026):**\n- Düz Dünya / Kolomb: Lindberg & Numbers; J. B. Russell, *Inventing the Flat Earth*; JSTOR Daily\n- Gemilerin karadan yürütülmesi: 21–22 Nisan 1453 gecesi, yaklaşık 70 gemi (kaynaklarda 67–72 arası)\n- Einstein: 1896 İsviçre Matura belgesi, matematik ve fizik 6/6\n- Atatürk soyadı: 2587 sayılı kanun (24 Kasım 1934), 2622 sayılı kanun (17 Aralık 1934)",
+"metin": "Açıklama:\nOrta Çağ'da herkes Dünya'yı düz mü sanıyordu? Einstein gerçekten matematikten kaldı mı? 🤔\n5 tarih efsanesi, 5 cevap. Önce tahmin et, sonra kaydır. Kaç tanesini bildin? Skorunu yorumlara yaz, arkadaşını etiketle! 👇\n\n\nKartlar: dy-01 … dy-12 (sırayla). Önerilen saat: hafta içi 19.00–20.30 (TBH/TYT Rota ile çakışmayacak bir gün).\n\nKaynak notu (doğrulandı, 15 Aralık 2026):\n- Düz Dünya / Kolomb: Lindberg & Numbers; J. B. Russell, *Inventing the Flat Earth*; JSTOR Daily\n- Gemilerin karadan yürütülmesi: 21–22 Nisan 1453 gecesi, yaklaşık 70 gemi (kaynaklarda 67–72 arası)\n- Einstein: 1896 İsviçre Matura belgesi, matematik ve fizik 6/6\n- Atatürk soyadı: 2587 sayılı kanun (24 Kasım 1934), 2622 sayılı kanun (17 Aralık 1934)",
 "ogeler": [
 {
 "tip": "img",
@@ -197,7 +197,7 @@
 "tur": "video",
 "durum": "Planlandı · 16 Ara 19.00 (Reel + Short)",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
-"metin": "# Hayali Röportaj #1 · Evliya Çelebi (Reels + YouTube Shorts)\n\n**Instagram açıklaması**\nKronika muhabirimiz 17. yüzyıla gitti ve Evliya Çelebi'ye 6 soru sordu! 🎙️\n\"Şefaat\" yerine \"seyahat\" diyen gezgin, Hezarfen'in uçuşunu ve 10 ciltlik Seyahatname'yi anlatıyor.\n\nVideonun sonundaki soruyu yorumlarda cevapla. Sıradaki konuğumuzu da sen seç: kimle röportaj yapalım? 👇\n\nℹ️ Canlandırmadır. Cevaplar Seyahatname'ye ve tarih kaynaklarına dayanır.\n\n#evliyaçelebi #seyahatname #tarih #osmanlıtarihi #hayaliröportaj #kronika #dijitaltarihmedya #tarihmolası #lise #tyttarih\n\n**YouTube Shorts başlığı**\nEvliya Çelebi'yle Hayali Röportaj 🎙️ \"Şefaat\" yerine \"seyahat\" dedi! #shorts\n\n**YouTube açıklaması**\nDijital Tarih ve Medya Kulübü'nün yeni serisi Hayali Röportaj'ın ilk konuğu Evliya Çelebi. Canlandırmadır; cevaplar Seyahatname'ye ve tarih kaynaklarına dayanır.\nGörseller: Seyahatname 1. cilt 1896 baskısı (Wikimedia Commons), Galata Kulesi 19. yy (Cornell University Library, CC BY 2.0).",
+"metin": "Instagram açıklaması\nKronika muhabirimiz 17. yüzyıla gitti ve Evliya Çelebi'ye 6 soru sordu! 🎙️\n\"Şefaat\" yerine \"seyahat\" diyen gezgin, Hezarfen'in uçuşunu ve 10 ciltlik Seyahatname'yi anlatıyor.\n\nVideonun sonundaki soruyu yorumlarda cevapla. Sıradaki konuğumuzu da sen seç: kimle röportaj yapalım? 👇\n\nℹ️ Canlandırmadır. Cevaplar Seyahatname'ye ve tarih kaynaklarına dayanır.\n\n\nYouTube Shorts başlığı\nEvliya Çelebi'yle Hayali Röportaj 🎙️ \"Şefaat\" yerine \"seyahat\" dedi! #shorts\n\nYouTube açıklaması\nDijital Tarih ve Medya Kulübü'nün yeni serisi Hayali Röportaj'ın ilk konuğu Evliya Çelebi. Canlandırmadır; cevaplar Seyahatname'ye ve tarih kaynaklarına dayanır.\nGörseller: Seyahatname 1. cilt 1896 baskısı (Wikimedia Commons), Galata Kulesi 19. yy (Cornell University Library, CC BY 2.0).",
 "ogeler": [
 {
 "tip": "video",
@@ -216,7 +216,7 @@
 "tur": "video",
 "durum": "Planlandı (Reel + Short)",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
-"metin": "# Hayali Röportaj #2 · Barbaros Hayreddin Paşa\n\n**Instagram**\nKronika muhabirimiz bu kez denizlere açıldı: Barbaros Hayreddin Paşa'ya 6 soru sorduk! ⚓\nAsıl adı neydi, \"Barbaros\" lakabı nereden geldi, Preveze'de nasıl kazandı?\n\nSondaki soruyu yorumlarda cevapla, sıradaki savaşçıyı sen yaz! 👇\n\nℹ️ Canlandırmadır. Cevaplar Gazavât-ı Hayreddin Paşa'ya ve tarih kaynaklarına dayanır.\n\n#barbaroshayreddinpaşa #preveze #osmanlıdonanması #tarih #hayaliröportaj #kronika #dijitaltarihmedya #tyttarih #lise\n\n**YouTube Shorts başlığı**\nBarbaros Hayreddin Paşa'yla Hayali Röportaj ⚓ Asıl adı neydi? #shorts",
+"metin": "Instagram\nKronika muhabirimiz bu kez denizlere açıldı: Barbaros Hayreddin Paşa'ya 6 soru sorduk! ⚓\nAsıl adı neydi, \"Barbaros\" lakabı nereden geldi, Preveze'de nasıl kazandı?\n\nSondaki soruyu yorumlarda cevapla, sıradaki savaşçıyı sen yaz! 👇\n\nℹ️ Canlandırmadır. Cevaplar Gazavât-ı Hayreddin Paşa'ya ve tarih kaynaklarına dayanır.\n\n\nYouTube Shorts başlığı\nBarbaros Hayreddin Paşa'yla Hayali Röportaj ⚓ Asıl adı neydi? #shorts",
 "ogeler": [
 {
 "tip": "video",
@@ -235,7 +235,7 @@
 "tur": "gorsel",
 "durum": "Planlandı · 19 Ara 19.00",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
-"metin": "TYT • AYT Tarih Rotası | 9. Sınıf 4. Ünite: İlk ve Orta Çağlarda Türk Dünyası\n\nBozkırdan devlete, Orhun'dan Avrupa'ya… Türk adı ve anayurt, Orta Asya'dan göçler, Asya Hun, Kök Türk ve Uygur devletleri, Kavimler Göçü, kut-kurultay-töre, ordu, toplum, inanç ve sanat tek seride. Son karttaki \"Sınavda Dikkat!\" özetini kaydet, sınavdan önce tekrar et.\n\nKaynak: MEB 9. Sınıf Tarih, 4. Ünite (OGM Materyal konu özetleriyle). Fotoğraflar: Wikimedia Commons.\n\n#TYT #AYT #YKS #Tarih #9SınıfTarih #KökTürk #OrhunYazıtları #TürkTarihi",
+"metin": "TYT • AYT Tarih Rotası | 9. Sınıf 4. Ünite: İlk ve Orta Çağlarda Türk Dünyası\n\nBozkırdan devlete, Orhun'dan Avrupa'ya… Türk adı ve anayurt, Orta Asya'dan göçler, Asya Hun, Kök Türk ve Uygur devletleri, Kavimler Göçü, kut-kurultay-töre, ordu, toplum, inanç ve sanat tek seride. Son karttaki \"Sınavda Dikkat!\" özetini kaydet, sınavdan önce tekrar et.\n\nKaynak: MEB 9. Sınıf Tarih, 4. Ünite (OGM Materyal konu özetleriyle). Fotoğraflar: Wikimedia Commons.",
 "ogeler": [
 {
 "tip": "img",
@@ -474,7 +474,7 @@
 "tur": "gorsel",
 "durum": "Planlandı · 21 Ara 19.00",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
-"metin": "📅 Tarihte Bu Hafta | 21 – 27 Aralık\n\n🧩 21 Aralık 1913 · İlk çapraz bulmaca yayımlandı\n❄️ 22 Aralık 1914 · Sarıkamış Harekâtı başladı\n📜 23 Aralık 1876 · Kanun-i Esasi ilan edildi\n🌍 24 Aralık 1968 · \"Dünya Doğuşu\" fotoğrafı çekildi\n👑 25 Aralık 800 · Şarlman imparator ilan edildi\n🚩 26 Aralık 1991 · Sovyetler Birliği resmen dağıldı\n🇹🇷 27 Aralık 1919 · Mustafa Kemal Ankara'ya geldi\n\nKaydırarak her olayın neden önemli olduğunu oku 👉\n\nBu çalışmayı öğrencimiz hazırladı. Görseller: Wikimedia Commons ve kulüp grafikleri. Kaynaklar her kartın altında.\n\n#tarihtebuhafta #tarih #sarıkamış #kanuniesasi #ataturk #ankara #tyt #ayt #dijitaltarihmedya",
+"metin": "📅 Tarihte Bu Hafta | 21 – 27 Aralık\n\n🧩 21 Aralık 1913 · İlk çapraz bulmaca yayımlandı\n❄️ 22 Aralık 1914 · Sarıkamış Harekâtı başladı\n📜 23 Aralık 1876 · Kanun-i Esasi ilan edildi\n🌍 24 Aralık 1968 · \"Dünya Doğuşu\" fotoğrafı çekildi\n👑 25 Aralık 800 · Şarlman imparator ilan edildi\n🚩 26 Aralık 1991 · Sovyetler Birliği resmen dağıldı\n🇹🇷 27 Aralık 1919 · Mustafa Kemal Ankara'ya geldi\n\nKaydırarak her olayın neden önemli olduğunu oku 👉\n\nBu çalışmayı öğrencimiz hazırladı. Görseller: Wikimedia Commons ve kulüp grafikleri. Kaynaklar her kartın altında.",
 "ogeler": [
 {
 "tip": "img",
@@ -542,7 +542,7 @@
 "tur": "gorsel",
 "durum": "Planlandı · 23 Ara 19.00",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
-"metin": "TYT • AYT Tarih Rotası | 9. Sınıf 5. Ünite: İslam Medeniyetinin Doğuşu\n\nMekke'den Bağdat'a, Bağdat'tan Endülüs'e… İslamiyet öncesi Arabistan, Hz. Muhammed ve Hicret, savaşlar ve antlaşmalar, Veda Hutbesi, Dört Halife dönemi, Emeviler, Abbasiler, Talas Savaşı, Endülüs, devlet yönetimi, bilim ve sanat tek seride. Son karttaki \"Sınavda Dikkat!\" özetini kaydet, sınavdan önce tekrar et.\n\nKaynak: MEB 9. Sınıf Tarih, 5. Ünite. Fotoğraflar: Wikimedia Commons.\n\n#TYT #AYT #YKS #Tarih #9SınıfTarih #İslamTarihi #Abbasiler #TalasSavaşı #Endülüs",
+"metin": "TYT • AYT Tarih Rotası | 9. Sınıf 5. Ünite: İslam Medeniyetinin Doğuşu\n\nMekke'den Bağdat'a, Bağdat'tan Endülüs'e… İslamiyet öncesi Arabistan, Hz. Muhammed ve Hicret, savaşlar ve antlaşmalar, Veda Hutbesi, Dört Halife dönemi, Emeviler, Abbasiler, Talas Savaşı, Endülüs, devlet yönetimi, bilim ve sanat tek seride. Son karttaki \"Sınavda Dikkat!\" özetini kaydet, sınavdan önce tekrar et.\n\nKaynak: MEB 9. Sınıf Tarih, 5. Ünite. Fotoğraflar: Wikimedia Commons.",
 "ogeler": [
 {
 "tip": "img",
@@ -759,7 +759,7 @@
 "tur": "gorsel",
 "durum": "Planlandı · 16 Ara 20.30",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
-"metin": "📅 Tarihte Bu Hafta | 14 – 20 Aralık\n\n🧭 14 Aralık 1911 · Amundsen Güney Kutbu'na ulaştı\n📜 15 Aralık 1791 · ABD Haklar Bildirgesi yürürlüğe girdi\n🫖 16 Aralık 1773 · Boston Çay Partisi\n🕯️ 17 Aralık 1273 · Mevlânâ vefat etti (Şeb-i Arûs)\n⚔️ 18 Aralık 1916 · Verdun Muharebesi sona erdi\n🇹🇷 19-20 Aralık 1915 · İtilaf kuvvetleri Anafartalar ve Arıburnu'ndan çekildi\n🗺️ 20 Aralık 1803 · Louisiana ABD'ye devredildi\n\nKaydırarak her olayın neden önemli olduğunu oku 👉\n\nBu çalışmayı öğrencimiz hazırladı. Görseller: Wikimedia Commons ve kulüp grafikleri. Kaynaklar her kartın altında.\n\n#tarihtebuhafta #tarih #mevlana #şebiarus #çanakkale #amundsen #tyt #ayt #dijitaltarihmedya",
+"metin": "📅 Tarihte Bu Hafta | 14 – 20 Aralık\n\n🧭 14 Aralık 1911 · Amundsen Güney Kutbu'na ulaştı\n📜 15 Aralık 1791 · ABD Haklar Bildirgesi yürürlüğe girdi\n🫖 16 Aralık 1773 · Boston Çay Partisi\n🕯️ 17 Aralık 1273 · Mevlânâ vefat etti (Şeb-i Arûs)\n⚔️ 18 Aralık 1916 · Verdun Muharebesi sona erdi\n🇹🇷 19-20 Aralık 1915 · İtilaf kuvvetleri Anafartalar ve Arıburnu'ndan çekildi\n🗺️ 20 Aralık 1803 · Louisiana ABD'ye devredildi\n\nKaydırarak her olayın neden önemli olduğunu oku 👉\n\nBu çalışmayı öğrencimiz hazırladı. Görseller: Wikimedia Commons ve kulüp grafikleri. Kaynaklar her kartın altında.",
 "ogeler": [
 {
 "tip": "img",
