@@ -199,6 +199,7 @@ section{margin-top:34px}
 .gc .im{position:relative;aspect-ratio:4/5;background:#0b2340 center/cover no-repeat}
 .gc .im .n{position:absolute;top:8px;right:8px;background:rgba(3,10,22,.72);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:700}
 .gc .im .ty{position:absolute;top:8px;left:8px;background:var(--gold);color:#1b1404;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.gc .new{position:absolute;bottom:8px;left:8px;background:var(--ok);color:#03210f;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800}
 .gc .im .ty.video{background:var(--me)}.gc .im .ty.pdf{background:var(--sky)}
 .gc .im .pl{position:absolute;inset:0;display:grid;place-items:center;font-size:40px;color:#fff;text-shadow:0 2px 12px #000}
 .gc .im.lock{display:grid;place-items:center;font-size:44px;background:linear-gradient(135deg,#123e6e,#0a1f3a)}
@@ -498,6 +499,8 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 const ROOT='https://raw.githubusercontent.com/berkey246-coder/proje/main/';
 const U=p=>/^https?:/.test(p)?p:ROOT+p;
 let GAL=store.get('dtm-gal',{koleksiyonlar:[]}), gfil='hepsi', gall=false, vcur=null;
+let seen=store.get('dtm-gal-seen',{});const isNew=k=>k.eklendi&&!seen[k.id]&&store.get('dtm-gal-first',null)!==null;
+if(store.get('dtm-gal-first',null)===null)store.set('dtm-gal-first',Date.now());
 const TY={gorsel:'GÖRSEL',video:'VİDEO',pdf:'PDF'};
 function renderGal(){
  const K=GAL.koleksiyonlar||[];
@@ -505,21 +508,22 @@ function renderGal(){
  const F=[['hepsi','Hepsi'],['gorsel','Görseller'],['video','Videolar'],['pdf','PDF\'ler'],...seriler.map(x=>['s:'+x,x])];
  $('gf').innerHTML=F.map(f=>'<button data-gf="'+esc(f[0])+'" class="'+(gfil===f[0]?'on':'')+'">'+esc(f[1])+'</button>').join('');
  let L=K.filter(k=>gfil==='hepsi'||k.tur===gfil||('s:'+k.seri)===gfil);
- $('galc').textContent=K.length?K.length+' koleksiyon · '+K.reduce((a,k)=>a+(k.ogeler||[]).length,0)+' dosya':'Claude\'un ürettiği her şey';
+ const nn=K.filter(isNew).length;
+ $('galc').textContent=K.length?(nn?nn+' yeni · ':'')+K.length+' koleksiyon · '+K.reduce((a,k)=>a+(k.ogeler||[]).length,0)+' dosya':'Claude\'un ürettiği her şey';
  const lim=gall||gfil!=='hepsi'?L.length:6;
  $('gmore').hidden=L.length<=lim;
  $('gg').innerHTML=L.length?L.slice(0,lim).map(k=>{
   const o=(k.ogeler||[])[0], n=(k.ogeler||[]).length;
   const im=o?'<div class="im" style="background-image:url(\''+esc(U(o.k))+'\')">':'<div class="im lock">🔒';
-  return '<button class="gc" data-gal="'+esc(k.id)+'">'+im+'<span class="ty '+esc(k.tur)+'">'+(TY[k.tur]||'')+'</span>'+(n>1?'<span class="n">'+n+'</span>':'')+(k.tur==='video'&&o?'<span class="pl">▶</span>':'')+'</div><div class="tx"><b>'+esc(k.baslik)+'</b><span>'+esc(k.durum||'')+'</span></div></button>'}).join('')
+  return '<button class="gc" data-gal="'+esc(k.id)+'">'+im+'<span class="ty '+esc(k.tur)+'">'+(TY[k.tur]||'')+'</span>'+(n>1?'<span class="n">'+n+'</span>':'')+(k.tur==='video'&&o?'<span class="pl">▶</span>':'')+(isNew(k)?'<span class="new">YENİ</span>':'')+'</div><div class="tx"><b>'+esc(k.baslik)+'</b><span>'+esc(k.durum||'')+'</span></div></button>'}).join('')
   :'<div class="empty">'+(K.length?'Bu filtrede bir şey yok.':'Galeri yükleniyor…')+'</div>';
 }
 async function loadGal(){
- try{const r=await fetch(RAW+'galeri.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;GAL=await r.json();store.set('dtm-gal',GAL)}catch(_){}
+ try{const r=await fetch(RAW+'galeri.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;GAL=await r.json();store.set('dtm-gal',GAL);if(!store.get('dtm-gal-init',false)){(GAL.koleksiyonlar||[]).forEach(k=>seen[k.id]=1);store.set('dtm-gal-seen',seen);store.set('dtm-gal-init',true)}}catch(_){}
  renderGal();
 }
 function openGal(id,start){
- const k=(GAL.koleksiyonlar||[]).find(x=>x.id===id);if(!k)return;vcur=k;
+ const k=(GAL.koleksiyonlar||[]).find(x=>x.id===id);if(!k)return;vcur=k;seen[k.id]=1;store.set('dtm-gal-seen',seen);setTimeout(renderGal,300);
  $('vwT').textContent=k.baslik;$('vwD').textContent=[k.seri,k.durum].filter(Boolean).join(' · ');
  const O=k.ogeler||[];
  $('vwS').innerHTML=(O.length?O.map((o,i)=>'<div>'+(o.tip==='video'?'<video src="'+esc(U(o.src))+'" poster="'+esc(U(o.poster||o.k))+'" controls playsinline preload="none"></video>':'<img src="'+esc(U(o.src))+'" alt="'+esc(o.ad||'')+'" loading="'+(i<2?'eager':'lazy')+'">')+'</div>').join(''):'')+

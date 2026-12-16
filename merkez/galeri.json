@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-16T09:42",
+"guncelleme": "2026-12-16T10:25",
 "koleksiyonlar": [
 {
 "id": "kronika-haftalik-1216",
@@ -11,7 +11,8 @@
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
 "drive": "https://drive.google.com/drive/folders/1hpxg7GVxfPWxyBtctEeceT1iB23PiwDY",
 "gizli": true,
-"ogeler": []
+"ogeler": [],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "kim-bu-1",
@@ -71,7 +72,8 @@
 "h": 1350,
 "ad": "kimbu1-06-cevap.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "dogru-mu-1",
@@ -187,7 +189,8 @@
 "h": 1920,
 "ad": "dy1-hikaye-1080x1920.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "hayali-roportaj-evliya",
@@ -206,7 +209,8 @@
 "k": "merkez/galeri/hayali-roportaj-evliya/t01.jpg",
 "ad": "hayali-roportaj-1-evliya-celebi.mp4"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "hayali-roportaj-barbaros",
@@ -225,7 +229,8 @@
 "k": "merkez/galeri/hayali-roportaj-barbaros/t01.jpg",
 "ad": "hayali-roportaj-2-barbaros-hayreddin.mp4"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "tyt-rota-u4",
@@ -389,7 +394,8 @@
 "h": 1350,
 "ad": "tyt-rota-u4-19-kapanis.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "kacirdiklariniz",
@@ -464,7 +470,8 @@
 "h": 1350,
 "ad": "tbh-13-aralik-drake.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "tbh-21-27-aralik",
@@ -532,7 +539,8 @@
 "h": 1350,
 "ad": "tbh-27-aralik-ataturk-ankara.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "tyt-rota-u5",
@@ -696,7 +704,8 @@
 "h": 1350,
 "ad": "tyt-rota-u5-19-kapanis.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "koridor-ornek",
@@ -714,7 +723,8 @@
 "k": "merkez/galeri/koridor-ornek/t01.jpg",
 "ad": "koridor-roportaji-ornek-kurgu.mp4"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "kronika-kapak",
@@ -749,7 +759,8 @@
 "h": 678,
 "ad": "tbmm.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "tbh-14-20-aralik",
@@ -817,7 +828,8 @@
 "h": 1350,
 "ad": "tbh-20-aralik-louisiana.jpg"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "bulten-2",
@@ -838,7 +850,8 @@
 "h": 911,
 "ad": "Kapak"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "bulten-1",
@@ -859,7 +872,8 @@
 "h": 911,
 "ad": "Kapak"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 },
 {
 "id": "tanitim-kitapcigi",
@@ -880,7 +894,8 @@
 "h": 911,
 "ad": "Kapak"
 }
-]
+],
+"eklendi": "2026-12-16T10:25"
 }
 ]
 }
