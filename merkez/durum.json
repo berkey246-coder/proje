@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-16T02:05:00+03:00",
- "mesaj": "Her işin içine dosyaları, önizlemeleri ve ilgili Claude işinin bağlantısını koydum.",
+ "guncelleme": "2026-12-16T07:45:00+03:00",
+ "mesaj": "Bugün kulüp saati: Kronika PDF'lerini dersten önce gönder. DTM Merkez yeni sürümle yayında.",
  "metricool": {
   "ay": "Aralık",
   "kullanilan": 14,
@@ -31,7 +31,7 @@
   {
    "id": "kronika-yayin",
    "baslik": "Kronika sitesini yayınla",
-   "aciklama": "Paket İndirilenler'de. DTM-Panel'de 2'ye bas.",
+   "aciklama": "Kronika işi senden bir seçim bekliyor: yayını Claude mı yapsın, sen mi. Claude'daki işi aç ve seç; ya da DTM-Panel'de 2'ye bas.",
    "son": "2026-12-16",
    "komut": "kronika-site",
    "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
@@ -91,6 +91,30 @@
    "son": "2026-12-17",
    "komut": "klip",
    "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T"
+  },
+  {
+   "id": "youtube-devam-1216",
+   "baslik": "YouTube serisine devam ettir",
+   "aciklama": "10. sınıf 1. ünite yayında. Sıradaki iki video hazır; yüklenmesi için bilgisayarda Chrome açık olsun, sonra Claude'daki işe 'devam' yaz.",
+   "son": "2026-12-16",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQPZHV9QmJjVqmq38Lu3oYtc",
+   "dosyalar": [
+    {
+     "ad": "Selçuklularda Devlet ve Ordu",
+     "url": "https://youtu.be/IoDkKhtaU-Y",
+     "tip": "link"
+    },
+    {
+     "ad": "Geçim, Yerleşme ve Şehirleşme",
+     "url": "https://youtu.be/K6MpgeQ7eXQ",
+     "tip": "link"
+    },
+    {
+     "ad": "Anadolu'da Türk-İslam Kültürünün İzleri",
+     "url": "https://youtu.be/Vu6-dEcyMmA",
+     "tip": "link"
+    }
+   ]
   }
  ],
  "yaklasan": [
@@ -233,7 +257,7 @@
   {
    "ad": "Kronika sistemi",
    "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
-   "durum": "Kendi işliyor · Salı 18.35"
+   "durum": "Senden yayın seçimi bekliyor"
   },
   {
    "ad": "Paylaşım akışı (TBH, TYT Rota)",
@@ -253,7 +277,7 @@
   {
    "ad": "YouTube sınıf sınıf seri",
    "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQPZHV9QmJjVqmq38Lu3oYtc",
-   "durum": "Çalışıyor"
+   "durum": "Durdu · 'devam' yazınca sürer"
   },
   {
    "ad": "DTM Merkez",
