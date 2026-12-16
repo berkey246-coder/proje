@@ -11,6 +11,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: merkez-app
+      - name: Anahtar kontrolu
+        env:
+          T: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          echo "anahtar uzunlugu: ${#T}"
+          code=$(curl -s -o /tmp/s.json -w '%{http_code}' -H "Authorization: Bearer $T" "https://api.netlify.com/api/v1/sites?per_page=100")
+          echo "HTTP $code"
+          jq -r '.[]?|.name' /tmp/s.json 2>/dev/null | head -20 || true
       - name: Netlify'a yukle
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
