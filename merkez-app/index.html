@@ -186,6 +186,45 @@ section{margin-top:34px}
 }
 @media(min-width:821px){.hero .orbbox{grid-row:1}.hero .hi{grid-row:1}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* galeri */
+.gf{display:flex;gap:8px;overflow-x:auto;margin:0 -18px 12px;padding:0 18px 2px;scrollbar-width:none}
+.gf::-webkit-scrollbar{display:none}
+.gf button{flex:none;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:rgba(154,219,239,.08);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
+.gf button.on{background:var(--sky);color:#06142b;border-color:var(--sky)}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+@media(min-width:700px){.gg{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
+.gc{position:relative;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:pointer;text-align:left;padding:0;display:flex;flex-direction:column;transition:transform .15s}
+.gc:active{transform:scale(.97)}
+.gc .im{position:relative;aspect-ratio:4/5;background:#0b2340 center/cover no-repeat}
+.gc .im .n{position:absolute;top:8px;right:8px;background:rgba(3,10,22,.72);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:700}
+.gc .im .ty{position:absolute;top:8px;left:8px;background:var(--gold);color:#1b1404;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.gc .im .ty.video{background:var(--me)}.gc .im .ty.pdf{background:var(--sky)}
+.gc .im .pl{position:absolute;inset:0;display:grid;place-items:center;font-size:40px;color:#fff;text-shadow:0 2px 12px #000}
+.gc .im.lock{display:grid;place-items:center;font-size:44px;background:linear-gradient(135deg,#123e6e,#0a1f3a)}
+.gc .tx{padding:10px 12px 12px}
+.gc .tx b{display:block;font-size:14px;line-height:1.3}
+.gc .tx span{display:block;font-size:12px;color:var(--mute);margin-top:3px}
+.gmore{margin-top:12px;width:100%;justify-content:center}
+.vw{position:fixed;inset:0;z-index:40;background:#020812;display:flex;flex-direction:column}
+.vw[hidden]{display:none}
+.vw-top{display:flex;align-items:center;gap:10px;padding:calc(var(--safe-t) + 10px) 14px 10px}
+.vw-top div{flex:1}.vw-top b{display:block;font-size:15px;line-height:1.25}.vw-top span{font-size:12px;color:var(--mute)}
+.vw-x{width:44px;height:44px;border-radius:50%;border:0;background:rgba(154,219,239,.14);font-size:18px;cursor:pointer}
+.vw-s{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.vw-s::-webkit-scrollbar{display:none}
+.vw-s>div{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:0 6px}
+.vw-s img,.vw-s video{max-width:100%;max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px);border-radius:10px;object-fit:contain;background:#000}
+.vw-lock{max-width:340px;text-align:center;padding:20px}.vw-lock p{color:var(--mute)}
+.vw-dots{text-align:center;font-size:13px;color:var(--mute);padding:6px}
+.vw-b{display:flex;gap:8px;overflow-x:auto;padding:6px 14px calc(var(--safe-b) + 14px)}
+.vw-b .btn{flex:none;min-height:46px;font-size:15px;padding:0 16px}
+.vw-meta{max-height:28vh;overflow:auto;margin:0 14px 8px;padding:12px;border-radius:14px;background:rgba(154,219,239,.08);font-size:14px;white-space:pre-wrap}
+.fab{position:fixed;right:16px;bottom:calc(var(--safe-b) + 86px);z-index:20;min-height:54px;padding:0 20px;border-radius:99px;border:0;background:linear-gradient(135deg,var(--me),#ff9a5a);color:#1b0904;font-weight:800;font-size:15px;box-shadow:0 10px 30px rgba(255,111,89,.35);cursor:pointer;display:flex;align-items:center;gap:8px}
+.ask textarea{width:100%;min-height:130px;border-radius:14px;border:1px solid var(--line);background:rgba(3,10,22,.5);color:var(--ink);font:16px/1.45 Inter,sans-serif;padding:12px;resize:vertical}
+.ask .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ask .chips button{min-height:38px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:rgba(154,219,239,.08);color:var(--ink);font-size:13px;cursor:pointer}
+.ask .ctx{font-size:13px;color:var(--sky);margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -207,6 +246,13 @@ section{margin-top:34px}
   <div class="orbbox"><div class="orb"><div class="in"><div class="n" id="orbn">0</div><div class="l" id="orbl">iş seni<br>bekliyor</div></div></div></div>
   <div class="next" id="next"></div>
  </div>
+
+ <section id="galeri">
+  <div class="sh"><h2>Galeri</h2><span id="galc">Claude'un ürettiği her şey</span></div>
+  <div class="gf" id="gf"></div>
+  <div class="gg" id="gg"><div class="empty">Yükleniyor…</div></div>
+  <button class="btn g gmore" id="gmore" hidden>Tümünü göster</button>
+ </section>
 
  <section>
   <div class="sh"><h2>Bekleyenler</h2><span id="todoc"></span></div>
@@ -251,7 +297,7 @@ section{margin-top:34px}
    <div class="card"><h3>Ana ekrana uygulama olarak ekle</h3>
     <ol id="inst"><li>iPhone: Safari'de Paylaş düğmesi, sonra "Ana Ekrana Ekle".</li><li>Android: Chrome'da ⋮ menüsü, sonra "Uygulamayı yükle".</li><li>Bilgisayar: adres çubuğundaki yükle simgesi.</li></ol>
     <div class="acts"><button class="btn s" id="install" hidden>Şimdi yükle</button></div></div>
-   <div class="card"><h3>Masaüstü paneli</h3><p>Site yayını bilgisayar istiyor. Masaüstündeki DTM-Panel'i aç: 1 kulüp sitesi, 2 Kronika, 5 haftalık PDF'ler.</p></div>
+   <div class="card"><h3>Masaüstü paneli</h3><p>Galeri, görevler ve Claude'a yazma bilgisayarsız çalışır. Kulüp sitesi ve Kronika yayını şimdilik masaüstündeki DTM-Panel'den (1 ve 2).</p></div>
   </div>
  </section>
  <p class="foot">DTM Merkez · @dijitaltarihmedya · <span id="ver"></span></p>
@@ -259,6 +305,7 @@ section{margin-top:34px}
 
 <nav class="tabs" aria-label="Bölümler">
  <a class="tab on" href="#bugun" data-s="bugun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bugün</a>
+ <a class="tab" href="#galeri" data-s="galeri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Galeri</a>
  <a class="tab" href="#hafta" data-s="hafta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Hafta</a>
  <a class="tab" href="#komutlar" data-s="komutlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Komut</a>
  <a class="tab" href="#kurulum" data-s="kurulum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg>Bildirim</a>
@@ -273,11 +320,28 @@ section{margin-top:34px}
  <details id="shCw"><summary>Claude'a gidecek komut</summary><pre id="shC"></pre></details>
  <div class="acts"><a class="btn" id="shGo" href="https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ" target="_blank" rel="noopener">Kopyala ve Claude'u aç</a><a class="btn g" id="shWa" href="https://wa.me/" target="_blank" rel="noopener" hidden>WhatsApp'ı aç</a><a class="btn g" id="shP" href="#" target="_blank" rel="noopener" hidden>Claude'daki işi gör</a><button class="btn s" id="shDone">Bitti</button></div>
 </div></div>
+<div class="vw" id="vw" hidden role="dialog" aria-modal="true" aria-labelledby="vwT">
+ <div class="vw-top"><div><b id="vwT"></b><span id="vwD"></span></div><button class="vw-x" id="vwX" aria-label="Kapat">✕</button></div>
+ <div class="vw-s" id="vwS"></div>
+ <div class="vw-dots" id="vwN"></div>
+ <div class="vw-meta" id="vwM" hidden></div>
+ <div class="vw-b" id="vwB"></div>
+</div>
+<div class="sheet ask" id="ask" hidden><div class="sh-in" role="dialog" aria-modal="true" aria-labelledby="askT">
+ <button class="sh-x" id="askX" aria-label="Kapat">✕</button>
+ <small>CLAUDE'A YAZ</small><h2 id="askT">Ne yapılsın?</h2>
+ <p class="ctx" id="askC" hidden></p>
+ <textarea id="askI" placeholder="Örnek: Kim Bu? #2 için Sabiha Gökçen kartlarını hazırla."></textarea>
+ <div class="chips" id="askQ"></div>
+ <p style="color:var(--mute);font-size:13px;margin:0 0 12px">Gönder'e dokun: yazdığın kopyalanır ve Claude projesi açılır. Mesaj kutusuna yapıştırıp gönder.</p>
+ <div class="acts"><a class="btn" id="askGo" href="https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ" target="_blank" rel="noopener">Kopyala ve Claude'u aç</a></div>
+</div></div>
+<button class="fab" id="fab" aria-label="Claude'a yaz"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg>Claude'a yaz</button>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
 {
-const VER='v4 · 16 Aralık 2026';
+const VER='v5 · 16 Aralık 2026';
 const PROJ='https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ';
 const RAW='https://raw.githubusercontent.com/berkey246-coder/proje/main/merkez/';
 const ICS=RAW+'hatirlatmalar.ics';
@@ -418,7 +482,7 @@ document.addEventListener('click',e=>{
  if(e.target.closest('#shDone')){const t=curTask?todos().find(x=>x.id===curTask):todos().find(x=>x.komut===cur&&!done[x.id]);if(t){done[t.id]=true;store.set('dtm-done',done);render()}closeSheet();toast('Harika, bir iş daha bitti.');return}
  if(e.target.closest('#live')){$('livet').textContent='Yenileniyor…';load()}
 });
-const secs=['bugun','hafta','komutlar','kurulum'];
+const secs=['bugun','galeri','hafta','komutlar','kurulum'];
 const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting)document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.s===en.target.id))},{rootMargin:'-40% 0px -55% 0px'});
 secs.forEach(id=>io.observe($(id)));
 let dp;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;$('install').hidden=false});
@@ -429,6 +493,92 @@ $('ibarB').addEventListener('click',async()=>{if(dp){dp.prompt();await dp.userCh
 addEventListener('appinstalled',()=>$('ibar').classList.remove('on'));
 $('install').addEventListener('click',async()=>{if(!dp)return;dp.prompt();await dp.userChoice;dp=null;$('install').hidden=true});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+
+// ---------- GALERİ ----------
+const ROOT='https://raw.githubusercontent.com/berkey246-coder/proje/main/';
+const U=p=>/^https?:/.test(p)?p:ROOT+p;
+let GAL=store.get('dtm-gal',{koleksiyonlar:[]}), gfil='hepsi', gall=false, vcur=null;
+const TY={gorsel:'GÖRSEL',video:'VİDEO',pdf:'PDF'};
+function renderGal(){
+ const K=GAL.koleksiyonlar||[];
+ const seriler=[...new Set(K.map(k=>k.seri).filter(Boolean))];
+ const F=[['hepsi','Hepsi'],['gorsel','Görseller'],['video','Videolar'],['pdf','PDF\'ler'],...seriler.map(x=>['s:'+x,x])];
+ $('gf').innerHTML=F.map(f=>'<button data-gf="'+esc(f[0])+'" class="'+(gfil===f[0]?'on':'')+'">'+esc(f[1])+'</button>').join('');
+ let L=K.filter(k=>gfil==='hepsi'||k.tur===gfil||('s:'+k.seri)===gfil);
+ $('galc').textContent=K.length?K.length+' koleksiyon · '+K.reduce((a,k)=>a+(k.ogeler||[]).length,0)+' dosya':'Claude\'un ürettiği her şey';
+ const lim=gall||gfil!=='hepsi'?L.length:6;
+ $('gmore').hidden=L.length<=lim;
+ $('gg').innerHTML=L.length?L.slice(0,lim).map(k=>{
+  const o=(k.ogeler||[])[0], n=(k.ogeler||[]).length;
+  const im=o?'<div class="im" style="background-image:url(\''+esc(U(o.k))+'\')">':'<div class="im lock">🔒';
+  return '<button class="gc" data-gal="'+esc(k.id)+'">'+im+'<span class="ty '+esc(k.tur)+'">'+(TY[k.tur]||'')+'</span>'+(n>1?'<span class="n">'+n+'</span>':'')+(k.tur==='video'&&o?'<span class="pl">▶</span>':'')+'</div><div class="tx"><b>'+esc(k.baslik)+'</b><span>'+esc(k.durum||'')+'</span></div></button>'}).join('')
+  :'<div class="empty">'+(K.length?'Bu filtrede bir şey yok.':'Galeri yükleniyor…')+'</div>';
+}
+async function loadGal(){
+ try{const r=await fetch(RAW+'galeri.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;GAL=await r.json();store.set('dtm-gal',GAL)}catch(_){}
+ renderGal();
+}
+function openGal(id,start){
+ const k=(GAL.koleksiyonlar||[]).find(x=>x.id===id);if(!k)return;vcur=k;
+ $('vwT').textContent=k.baslik;$('vwD').textContent=[k.seri,k.durum].filter(Boolean).join(' · ');
+ const O=k.ogeler||[];
+ $('vwS').innerHTML=(O.length?O.map((o,i)=>'<div>'+(o.tip==='video'?'<video src="'+esc(U(o.src))+'" poster="'+esc(U(o.poster||o.k))+'" controls playsinline preload="none"></video>':'<img src="'+esc(U(o.src))+'" alt="'+esc(o.ad||'')+'" loading="'+(i<2?'eager':'lazy')+'">')+'</div>').join(''):'')+
+  (k.gizli?'<div><div class="vw-lock"><div style="font-size:48px">🔒</div><h3>Özel belge</h3><p>İçinde öğrenci adları olduğu için herkese açık yere konmadı. Senin Google Drive\'ında duruyor.</p>'+(k.drive?'<a class="btn" href="'+esc(k.drive)+'" target="_blank" rel="noopener">Drive\'da aç</a>':'')+'</div></div>':'');
+ const total=O.length+(k.gizli?1:0);
+ const upd=()=>{const i=Math.round($('vwS').scrollLeft/$('vwS').clientWidth);$('vwN').textContent=total>1?(i+1)+' / '+total:''};
+ $('vwS').onscroll=()=>{clearTimeout(upd.h);upd.h=setTimeout(upd,60)};
+ $('vwM').hidden=!k.metin;$('vwM').textContent=k.metin||'';
+ const B=[];
+ if(O.length&&navigator.share)B.push('<button class="btn" data-vw="share1">Bunu paylaş</button>');
+ if(O.length>1&&navigator.share&&k.tur!=='video')B.push('<button class="btn s" data-vw="shareall">Hepsini paylaş ('+Math.min(O.length,10)+')</button>');
+ if(O.length)B.push('<button class="btn g" data-vw="dl">İndir</button>');
+ if(k.pdf)B.push('<a class="btn g" href="'+esc(U(k.pdf))+'" target="_blank" rel="noopener">PDF dosyası</a>');
+ if(k.drive)B.push('<a class="btn g" href="'+esc(k.drive)+'" target="_blank" rel="noopener">Drive\'da aç</a>');
+ if(k.metin)B.push('<button class="btn g" data-vw="txt">Açıklamayı kopyala</button>');
+ B.push('<button class="btn g" data-vw="ask">Değişiklik iste</button>');
+ if(k.proje)B.push('<a class="btn g" href="'+esc(k.proje)+'" target="_blank" rel="noopener">Claude\'daki işi gör</a>');
+ $('vwB').innerHTML=B.join('');
+ $('vw').hidden=false;document.body.style.overflow='hidden';
+ requestAnimationFrame(()=>{$('vwS').scrollLeft=(start||0)*$('vwS').clientWidth;upd()});
+ history.pushState({vw:1},'');
+}
+function closeVw(){if($('vw').hidden)return;$('vw').hidden=true;document.body.style.overflow='';$('vwS').querySelectorAll('video').forEach(v=>v.pause())}
+addEventListener('popstate',()=>{closeVw();closeAsk()});
+const vIdx=()=>Math.round($('vwS').scrollLeft/$('vwS').clientWidth);
+async function toFile(o){const r=await fetch(U(o.src));const b=await r.blob();const ext=o.tip==='video'?'mp4':'jpg';return new File([b],(vcur.id+'-'+String((vcur.ogeler.indexOf(o))+1).padStart(2,'0')+'.'+ext),{type:o.tip==='video'?'video/mp4':'image/jpeg'})}
+async function vwAct(a){
+ const O=vcur.ogeler||[], o=O[Math.min(vIdx(),O.length-1)];
+ try{
+  if(a==='share1'||a==='shareall'){
+   toast('Hazırlanıyor…');
+   const files=a==='share1'?[await toFile(o)]:await Promise.all(O.slice(0,10).map(toFile));
+   if(navigator.canShare&&!navigator.canShare({files})){toast('Bu cihaz dosya paylaşamıyor, İndir\'i kullan');return}
+   if(vcur.metin)copyText(vcur.metin);
+   await navigator.share({files,title:vcur.baslik});
+  }else if(a==='dl'){
+   const f=await toFile(o);const u=URL.createObjectURL(f);const l=document.createElement('a');l.href=u;l.download=f.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('İndirildi: '+f.name);
+  }else if(a==='txt'){toast(copyText(vcur.metin)?'Açıklama kopyalandı':'Kopyalanamadı')}
+  else if(a==='ask'){const i=vIdx();openAsk('Galeri: "'+vcur.baslik+'"'+(O.length>1?', '+(i+1)+'. dosya':'')+'. İstediğim değişiklik: ')}
+ }catch(err){if(err&&err.name!=='AbortError')toast('Olmadı, tekrar dene')}
+}
+// ---------- CLAUDE'A YAZ ----------
+const ASKQ=['Bu haftanın paylaşımlarını göster','Yeni bir Kim Bu? hazırla','Kronika\'da ne durumdayız?','Benden ne bekleniyor?','Galeriye eksik ne var, ekle'];
+function openAsk(pre,ctx){$('askI').value=pre||'';$('askC').hidden=!ctx;$('askC').textContent=ctx||'';$('askQ').innerHTML=ASKQ.map(q=>'<button data-askq="'+esc(q)+'">'+esc(q)+'</button>').join('');$('ask').hidden=false;setTimeout(()=>{const t=$('askI');t.focus();t.setSelectionRange(t.value.length,t.value.length)},50);if($('vw').hidden)history.pushState({ask:1},'')}
+function closeAsk(){$('ask').hidden=true}
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-gal]');if(g){openGal(g.dataset.gal,0);return}
+ const f=e.target.closest('[data-gf]');if(f){gfil=f.dataset.gf;renderGal();return}
+ const v=e.target.closest('[data-vw]');if(v){vwAct(v.dataset.vw);return}
+ const q=e.target.closest('[data-askq]');if(q){$('askI').value=q.dataset.askq;return}
+ if(e.target.closest('#gmore')){gall=true;renderGal();return}
+ if(e.target.closest('#vwX')){history.back();return}
+ if(e.target.closest('#fab')){openAsk('');return}
+ if(e.target.closest('#askX')||e.target.id==='ask'){closeAsk();return}
+ if(e.target.closest('#askGo')){const t=$('askI').value.trim();if(!t){e.preventDefault();toast('Önce ne istediğini yaz');return}toast(copyText('DTM Merkez\'den: '+t)?'Kopyalandı. Claude\'da yapıştır, gönder.':'Metni basılı tutup kopyala');setTimeout(closeAsk,300)}
+});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('vw').hidden)history.back();else closeAsk()}});
+renderGal();loadGal();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadGal()});
 renderStatic();render();load();
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }

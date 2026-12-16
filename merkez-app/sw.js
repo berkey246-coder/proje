@@ -1,5 +1,5 @@
 // DTM Merkez – çevrimdışı destek. Güncellemede sürümü artır.
-const CACHE='dtm-merkez-v4';
+const CACHE='dtm-merkez-v5';
 const FILES=['./','index.html','manifest.webmanifest','favicon.png','icons/apple-touch-icon.png','icons/favicon-48.png','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});

@@ -1,0 +1,886 @@
+{
+"guncelleme": "2026-12-16T09:40",
+"koleksiyonlar": [
+{
+"id": "kronika-haftalik-1216",
+"baslik": "Kronika · 16 Aralık öğrenci görevleri",
+"seri": "Kronika",
+"tarih": "2026-12-16",
+"tur": "pdf",
+"durum": "Bugün öğrencilere gönder",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
+"drive": "https://drive.google.com/drive/folders/1hpxg7GVxfPWxyBtctEeceT1iB23PiwDY",
+"gizli": true,
+"ogeler": []
+},
+{
+"id": "kim-bu-1",
+"baslik": "Kim Bu? #1 · Halide Edib",
+"seri": "Kim Bu?",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Planlandı · 17 Ara 19.00",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+"metin": "# Kim Bu? #1 · Halide Edib Adıvar (6 kart, 1080x1350)\n\n**Açıklama:**\n4 ipucu, 1 tarih kişiliği. Her kartta ipucu biraz daha kolaylaşıyor. 🕵️\nKaçıncı ipucunda bildin? Yorumlara 1, 2, 3 ya da 4 yaz! Sıradaki \"Kim Bu?\" için kimi istersiniz?\n\n#tarih #kimbu #halideedibadıvar #millimücadele #türkedebiyatı #dijitaltarihmedya\n\n**Not:** Cevap kartında şimdilik \"HE\" monogramı var (Wikimedia o akşam fotoğraf indirmeyi engelledi, 429).\nTelif süresi dolmuş bir Halide Edib fotoğrafı eklenirse `kaynak/halide-edib.json` içine `\"foto\": \"/yol/foto.jpg\"` yazıp\n`python3 kaynak/kimbu.py kaynak/halide-edib.json` ile yeniden üretilir.\n\n**Seri nasıl sürer:** Her bölüm için yeni bir json (no, ipuclari, isim, unvan, ozet) yeter; renderer aynı.\nDoğrulanan bilgiler: 1901 Üsküdar Amerikan Kız Koleji ilk Müslüman mezun; 1919 Sultanahmet mitingi konuşması;\nMillî Mücadele'de rütbe, \"Halide Onbaşı\"; Sinekli Bakkal önce İngilizce (The Clown and His Daughter, 1935).",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/kim-bu-1/01.jpg",
+"k": "merkez/galeri/kim-bu-1/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "kimbu1-01-kapak.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kim-bu-1/02.jpg",
+"k": "merkez/galeri/kim-bu-1/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "kimbu1-02-ipucu-1.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kim-bu-1/03.jpg",
+"k": "merkez/galeri/kim-bu-1/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "kimbu1-03-ipucu-2.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kim-bu-1/04.jpg",
+"k": "merkez/galeri/kim-bu-1/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "kimbu1-04-ipucu-3.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kim-bu-1/05.jpg",
+"k": "merkez/galeri/kim-bu-1/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "kimbu1-05-ipucu-4.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kim-bu-1/06.jpg",
+"k": "merkez/galeri/kim-bu-1/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "kimbu1-06-cevap.jpg"
+}
+]
+},
+{
+"id": "dogru-mu-1",
+"baslik": "Doğru mu, Yanlış mı? #1",
+"seri": "Doğru mu, Yanlış mı?",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Planlandı · 18 Ara 19.00 + hikâye",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+"metin": "# Doğru mu, Yanlış mı? #1 · Tarih Efsaneleri (12 kart, 1080x1350)\n\n**Açıklama:**\nOrta Çağ'da herkes Dünya'yı düz mü sanıyordu? Einstein gerçekten matematikten kaldı mı? 🤔\n5 tarih efsanesi, 5 cevap. Önce tahmin et, sonra kaydır. Kaç tanesini bildin? Skorunu yorumlara yaz, arkadaşını etiketle! 👇\n\n#tarih #doğrumuyanlışmı #tarihefsaneleri #bilgi #tarihbilgisi #tyt #ayt #dijitaltarihmedya\n\n**Kartlar:** dy-01 … dy-12 (sırayla). Önerilen saat: hafta içi 19.00–20.30 (TBH/TYT Rota ile çakışmayacak bir gün).\n\n**Kaynak notu (doğrulandı, 15 Aralık 2026):**\n- Düz Dünya / Kolomb: Lindberg & Numbers; J. B. Russell, *Inventing the Flat Earth*; JSTOR Daily\n- Gemilerin karadan yürütülmesi: 21–22 Nisan 1453 gecesi, yaklaşık 70 gemi (kaynaklarda 67–72 arası)\n- Einstein: 1896 İsviçre Matura belgesi, matematik ve fizik 6/6\n- Atatürk soyadı: 2587 sayılı kanun (24 Kasım 1934), 2622 sayılı kanun (17 Aralık 1934)",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/01.jpg",
+"k": "merkez/galeri/dogru-mu-1/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-01-kapak.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/02.jpg",
+"k": "merkez/galeri/dogru-mu-1/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-02-iddia-1-duz-dunya.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/03.jpg",
+"k": "merkez/galeri/dogru-mu-1/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-03-cevap-1-duz-dunya.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/04.jpg",
+"k": "merkez/galeri/dogru-mu-1/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-04-iddia-2-kolomb.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/05.jpg",
+"k": "merkez/galeri/dogru-mu-1/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-05-cevap-2-kolomb.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/06.jpg",
+"k": "merkez/galeri/dogru-mu-1/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-06-iddia-3-gemiler.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/07.jpg",
+"k": "merkez/galeri/dogru-mu-1/t07.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-07-cevap-3-gemiler.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/08.jpg",
+"k": "merkez/galeri/dogru-mu-1/t08.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-08-iddia-4-einstein.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/09.jpg",
+"k": "merkez/galeri/dogru-mu-1/t09.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-09-cevap-4-einstein.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/10.jpg",
+"k": "merkez/galeri/dogru-mu-1/t10.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-10-iddia-5-ataturk-soyadi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/11.jpg",
+"k": "merkez/galeri/dogru-mu-1/t11.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-11-cevap-5-ataturk-soyadi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/12.jpg",
+"k": "merkez/galeri/dogru-mu-1/t12.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "dy-12-kapanis.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/dogru-mu-1/13.jpg",
+"k": "merkez/galeri/dogru-mu-1/t13.jpg",
+"w": 1080,
+"h": 1920,
+"ad": "dy1-hikaye-1080x1920.jpg"
+}
+]
+},
+{
+"id": "hayali-roportaj-evliya",
+"baslik": "Hayali Röportaj · Evliya Çelebi",
+"seri": "Hayali Röportaj",
+"tarih": "2026-12-15",
+"tur": "video",
+"durum": "Planlandı · 16 Ara 19.00 (Reel + Short)",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
+"metin": "# Hayali Röportaj #1 · Evliya Çelebi (Reels + YouTube Shorts)\n\n**Instagram açıklaması**\nKronika muhabirimiz 17. yüzyıla gitti ve Evliya Çelebi'ye 6 soru sordu! 🎙️\n\"Şefaat\" yerine \"seyahat\" diyen gezgin, Hezarfen'in uçuşunu ve 10 ciltlik Seyahatname'yi anlatıyor.\n\nVideonun sonundaki soruyu yorumlarda cevapla. Sıradaki konuğumuzu da sen seç: kimle röportaj yapalım? 👇\n\nℹ️ Canlandırmadır. Cevaplar Seyahatname'ye ve tarih kaynaklarına dayanır.\n\n#evliyaçelebi #seyahatname #tarih #osmanlıtarihi #hayaliröportaj #kronika #dijitaltarihmedya #tarihmolası #lise #tyttarih\n\n**YouTube Shorts başlığı**\nEvliya Çelebi'yle Hayali Röportaj 🎙️ \"Şefaat\" yerine \"seyahat\" dedi! #shorts\n\n**YouTube açıklaması**\nDijital Tarih ve Medya Kulübü'nün yeni serisi Hayali Röportaj'ın ilk konuğu Evliya Çelebi. Canlandırmadır; cevaplar Seyahatname'ye ve tarih kaynaklarına dayanır.\nGörseller: Seyahatname 1. cilt 1896 baskısı (Wikimedia Commons), Galata Kulesi 19. yy (Cornell University Library, CC BY 2.0).",
+"ogeler": [
+{
+"tip": "video",
+"src": "merkez/galeri/hayali-roportaj-evliya/01.mp4",
+"poster": "merkez/galeri/hayali-roportaj-evliya/p01.jpg",
+"k": "merkez/galeri/hayali-roportaj-evliya/t01.jpg",
+"ad": "hayali-roportaj-1-evliya-celebi.mp4"
+}
+]
+},
+{
+"id": "hayali-roportaj-barbaros",
+"baslik": "Hayali Röportaj · Barbaros Hayreddin",
+"seri": "Hayali Röportaj",
+"tarih": "2026-12-15",
+"tur": "video",
+"durum": "Planlandı (Reel + Short)",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
+"metin": "# Hayali Röportaj #2 · Barbaros Hayreddin Paşa\n\n**Instagram**\nKronika muhabirimiz bu kez denizlere açıldı: Barbaros Hayreddin Paşa'ya 6 soru sorduk! ⚓\nAsıl adı neydi, \"Barbaros\" lakabı nereden geldi, Preveze'de nasıl kazandı?\n\nSondaki soruyu yorumlarda cevapla, sıradaki savaşçıyı sen yaz! 👇\n\nℹ️ Canlandırmadır. Cevaplar Gazavât-ı Hayreddin Paşa'ya ve tarih kaynaklarına dayanır.\n\n#barbaroshayreddinpaşa #preveze #osmanlıdonanması #tarih #hayaliröportaj #kronika #dijitaltarihmedya #tyttarih #lise\n\n**YouTube Shorts başlığı**\nBarbaros Hayreddin Paşa'yla Hayali Röportaj ⚓ Asıl adı neydi? #shorts",
+"ogeler": [
+{
+"tip": "video",
+"src": "merkez/galeri/hayali-roportaj-barbaros/01.mp4",
+"poster": "merkez/galeri/hayali-roportaj-barbaros/p01.jpg",
+"k": "merkez/galeri/hayali-roportaj-barbaros/t01.jpg",
+"ad": "hayali-roportaj-2-barbaros-hayreddin.mp4"
+}
+]
+},
+{
+"id": "tyt-rota-u4",
+"baslik": "TYT Rota · Ünite 4 (okunaklı)",
+"seri": "TYT Rota",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Planlandı · 19 Ara 19.00",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"metin": "TYT • AYT Tarih Rotası | 9. Sınıf 4. Ünite: İlk ve Orta Çağlarda Türk Dünyası\n\nBozkırdan devlete, Orhun'dan Avrupa'ya… Türk adı ve anayurt, Orta Asya'dan göçler, Asya Hun, Kök Türk ve Uygur devletleri, Kavimler Göçü, kut-kurultay-töre, ordu, toplum, inanç ve sanat tek seride. Son karttaki \"Sınavda Dikkat!\" özetini kaydet, sınavdan önce tekrar et.\n\nKaynak: MEB 9. Sınıf Tarih, 4. Ünite (OGM Materyal konu özetleriyle). Fotoğraflar: Wikimedia Commons.\n\n#TYT #AYT #YKS #Tarih #9SınıfTarih #KökTürk #OrhunYazıtları #TürkTarihi",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/01.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-01-kapak.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/02.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-02-kavramlar.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/03.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-03-turk-adi-ve-anayurt.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/04.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-04-bozkir-yasami.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/05.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-05-goc.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/06.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-06-asya-hun.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/07.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t07.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-07-kavimler-gocu.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/08.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t08.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-08-kok-turkler.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/09.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t09.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-09-orhun-yazitlari.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/10.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t10.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-10-uygurlar.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/11.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t11.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-11-diger-turk-devletleri.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/12.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t12.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-12-devlet-yonetimi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/13.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t13.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-13-kurultay-tore-ordu.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/14.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t14.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-14-toplum-ekonomi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/15.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t15.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-15-inanc.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/16.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t16.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-16-yazi-ve-sanat.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/17.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t17.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-17-ozet.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/18.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t18.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-18-mirasi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u4/19.jpg",
+"k": "merkez/galeri/tyt-rota-u4/t19.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u4-19-kapanis.jpg"
+}
+]
+},
+{
+"id": "kacirdiklariniz",
+"baslik": "Kaçırdıklarınız · 30 Kas–13 Ara",
+"seri": "Tarihte Bu Hafta",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Planlandı · 20 Ara 19.00",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/01.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-00-kacirdiklariniz-kapak.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/02.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-07-aralik-pearl-harbor.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/03.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-08-aralik-inf-antlasmasi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/04.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-09-aralik-kudus.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/05.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-10-aralik-insan-haklari.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/06.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-11-aralik-unicef.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/07.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t07.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-12-aralik-marconi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kacirdiklariniz/08.jpg",
+"k": "merkez/galeri/kacirdiklariniz/t08.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-13-aralik-drake.jpg"
+}
+]
+},
+{
+"id": "tbh-21-27-aralik",
+"baslik": "Tarihte Bu Hafta · 21–27 Aralık",
+"seri": "Tarihte Bu Hafta",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Planlandı · 21 Ara 19.00",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"metin": "📅 Tarihte Bu Hafta | 21 – 27 Aralık\n\n🧩 21 Aralık 1913 · İlk çapraz bulmaca yayımlandı\n❄️ 22 Aralık 1914 · Sarıkamış Harekâtı başladı\n📜 23 Aralık 1876 · Kanun-i Esasi ilan edildi\n🌍 24 Aralık 1968 · \"Dünya Doğuşu\" fotoğrafı çekildi\n👑 25 Aralık 800 · Şarlman imparator ilan edildi\n🚩 26 Aralık 1991 · Sovyetler Birliği resmen dağıldı\n🇹🇷 27 Aralık 1919 · Mustafa Kemal Ankara'ya geldi\n\nKaydırarak her olayın neden önemli olduğunu oku 👉\n\nBu çalışmayı öğrencimiz hazırladı. Görseller: Wikimedia Commons ve kulüp grafikleri. Kaynaklar her kartın altında.\n\n#tarihtebuhafta #tarih #sarıkamış #kanuniesasi #ataturk #ankara #tyt #ayt #dijitaltarihmedya",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/01.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-21-aralik-ilk-bulmaca.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/02.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-22-aralik-sarikamis.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/03.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-23-aralik-kanun-i-esasi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/04.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-24-aralik-dunya-dogusu.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/05.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-25-aralik-sarlman.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/06.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-26-aralik-sscb-dagildi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-21-27-aralik/07.jpg",
+"k": "merkez/galeri/tbh-21-27-aralik/t07.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-27-aralik-ataturk-ankara.jpg"
+}
+]
+},
+{
+"id": "tyt-rota-u5",
+"baslik": "TYT Rota · Ünite 5",
+"seri": "TYT Rota",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Planlandı · 23 Ara 19.00",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"metin": "TYT • AYT Tarih Rotası | 9. Sınıf 5. Ünite: İslam Medeniyetinin Doğuşu\n\nMekke'den Bağdat'a, Bağdat'tan Endülüs'e… İslamiyet öncesi Arabistan, Hz. Muhammed ve Hicret, savaşlar ve antlaşmalar, Veda Hutbesi, Dört Halife dönemi, Emeviler, Abbasiler, Talas Savaşı, Endülüs, devlet yönetimi, bilim ve sanat tek seride. Son karttaki \"Sınavda Dikkat!\" özetini kaydet, sınavdan önce tekrar et.\n\nKaynak: MEB 9. Sınıf Tarih, 5. Ünite. Fotoğraflar: Wikimedia Commons.\n\n#TYT #AYT #YKS #Tarih #9SınıfTarih #İslamTarihi #Abbasiler #TalasSavaşı #Endülüs",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/01.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-01-kapak.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/02.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-02-kavramlar.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/03.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-03-islam-oncesi-arabistan.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/04.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-04-mekke-donemi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/05.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-05-hicret-medine.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/06.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-06-savaslar-antlasmalar.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/07.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t07.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-07-veda-hutbesi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/08.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t08.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-08-dort-halife.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/09.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t09.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-09-fetihler.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/10.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t10.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-10-emeviler.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/11.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t11.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-11-endulus.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/12.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t12.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-12-abbasiler.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/13.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t13.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-13-talas.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/14.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t14.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-14-devlet-ordu.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/15.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t15.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-15-toplum-ekonomi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/16.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t16.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-16-bilim.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/17.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t17.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-17-sanat-mimari.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/18.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t18.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-18-ozet.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tyt-rota-u5/19.jpg",
+"k": "merkez/galeri/tyt-rota-u5/t19.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tyt-rota-u5-19-kapanis.jpg"
+}
+]
+},
+{
+"id": "koridor-ornek",
+"baslik": "Koridor Röportajı · örnek kurgu",
+"seri": "Koridor Röportajı",
+"tarih": "2026-12-15",
+"tur": "video",
+"durum": "Şablon · çekim bekliyor",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
+"ogeler": [
+{
+"tip": "video",
+"src": "merkez/galeri/koridor-ornek/01.mp4",
+"poster": "merkez/galeri/koridor-ornek/p01.jpg",
+"k": "merkez/galeri/koridor-ornek/t01.jpg",
+"ad": "koridor-roportaji-ornek-kurgu.mp4"
+}
+]
+},
+{
+"id": "kronika-kapak",
+"baslik": "Kronika Sayı 1 · kapak ve sayfa planı",
+"seri": "Kronika",
+"tarih": "2026-12-15",
+"tur": "gorsel",
+"durum": "Yayın 20 Ocak",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/kronika-kapak/01.jpg",
+"k": "merkez/galeri/kronika-kapak/t01.jpg",
+"w": 1000,
+"h": 678,
+"ad": "tbmm.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kronika-kapak/02.jpg",
+"k": "merkez/galeri/kronika-kapak/t02.jpg",
+"w": 1200,
+"h": 630,
+"ad": "og.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/kronika-kapak/03.jpg",
+"k": "merkez/galeri/kronika-kapak/t03.jpg",
+"w": 1000,
+"h": 678,
+"ad": "tbmm.jpg"
+}
+]
+},
+{
+"id": "tbh-14-20-aralik",
+"baslik": "Tarihte Bu Hafta · 14–20 Aralık",
+"seri": "Tarihte Bu Hafta",
+"tarih": "2026-12-14",
+"tur": "gorsel",
+"durum": "Planlandı · 16 Ara 20.30",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"metin": "📅 Tarihte Bu Hafta | 14 – 20 Aralık\n\n🧭 14 Aralık 1911 · Amundsen Güney Kutbu'na ulaştı\n📜 15 Aralık 1791 · ABD Haklar Bildirgesi yürürlüğe girdi\n🫖 16 Aralık 1773 · Boston Çay Partisi\n🕯️ 17 Aralık 1273 · Mevlânâ vefat etti (Şeb-i Arûs)\n⚔️ 18 Aralık 1916 · Verdun Muharebesi sona erdi\n🇹🇷 19-20 Aralık 1915 · İtilaf kuvvetleri Anafartalar ve Arıburnu'ndan çekildi\n🗺️ 20 Aralık 1803 · Louisiana ABD'ye devredildi\n\nKaydırarak her olayın neden önemli olduğunu oku 👉\n\nBu çalışmayı öğrencimiz hazırladı. Görseller: Wikimedia Commons ve kulüp grafikleri. Kaynaklar her kartın altında.\n\n#tarihtebuhafta #tarih #mevlana #şebiarus #çanakkale #amundsen #tyt #ayt #dijitaltarihmedya",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/01.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t01.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-14-aralik-amundsen.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/02.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t02.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-15-aralik-haklar-bildirgesi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/03.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t03.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-16-aralik-boston-cay-partisi.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/04.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t04.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-17-aralik-mevlana.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/05.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t05.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-18-aralik-verdun.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/06.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t06.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-19-aralik-anafartalar-tahliye.jpg"
+},
+{
+"tip": "img",
+"src": "merkez/galeri/tbh-14-20-aralik/07.jpg",
+"k": "merkez/galeri/tbh-14-20-aralik/t07.jpg",
+"w": 1080,
+"h": 1350,
+"ad": "tbh-20-aralik-louisiana.jpg"
+}
+]
+},
+{
+"id": "bulten-2",
+"baslik": "DTM Bülten · Sayı 2 (Kasım)",
+"seri": "Bülten",
+"tarih": "2026-11-30",
+"tur": "pdf",
+"durum": "Yayınlandı",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"drive": "https://drive.google.com/file/d/1BVslN5UFDZFRev39PPG6YRXvD3s-OlVk/view",
+"gizli": true,
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/bulten-2/01.jpg",
+"k": "merkez/galeri/bulten-2/t01.jpg",
+"w": 1287,
+"h": 911,
+"ad": "Kapak"
+}
+]
+},
+{
+"id": "bulten-1",
+"baslik": "DTM Bülten · Sayı 1 (Eylül–Ekim)",
+"seri": "Bülten",
+"tarih": "2026-11-01",
+"tur": "pdf",
+"durum": "Yayınlandı",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"drive": "https://drive.google.com/file/d/1mBWWpIsjobQWupbspJfbOGeLvJv1xKHV/view",
+"gizli": true,
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/bulten-1/01.jpg",
+"k": "merkez/galeri/bulten-1/t01.jpg",
+"w": 1287,
+"h": 911,
+"ad": "Kapak"
+}
+]
+},
+{
+"id": "tanitim-kitapcigi",
+"baslik": "Kulüp Tanıtım Kitapçığı",
+"seri": "Bülten",
+"tarih": "2026-10-01",
+"tur": "pdf",
+"durum": "Yayınlandı",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+"drive": "https://drive.google.com/file/d/1aljLvAdrtD79CSKduNYuPlumhcqe1vQH/view",
+"gizli": true,
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/tanitim-kitapcigi/01.jpg",
+"k": "merkez/galeri/tanitim-kitapcigi/t01.jpg",
+"w": 1287,
+"h": 911,
+"ad": "Kapak"
+}
+]
+}
+]
+}
