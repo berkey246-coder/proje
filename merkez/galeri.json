@@ -1,6 +1,27 @@
 {
-"guncelleme": "2026-12-16T10:25",
+"guncelleme": "2026-12-16T10:26",
 "koleksiyonlar": [
+{
+"id": "hangisi-once-oyunu",
+"baslik": "Hangisi Önce? · Oyun 9",
+"seri": "Oyunlar",
+"tarih": "2026-12-16",
+"tur": "gorsel",
+"durum": "Sitede · yayın paketi hazır",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQViUmN1VMqvjyC8SdGnLij2",
+"metin": "Tek dosya: index.html. İki tarihî olay, \"hangisi daha önce?\" 10 tur, puan + seri + kısa not, sonunda unvan ve \"Skorumu paylaş\".\n44 olay (375 Kavimler Göçü → 1989 Berlin Duvarı), TYT/AYT konularıyla örtüşüyor. Olay eklemek için `const E=[...]` dizisine [ad, yıl, not] ekle.\nOynanabilir sürüm (Claude artifact): https://claude.ai/artifact/NmX25sFT3RKE8KLZd5vNjv\nSiteye eklemek için: Oyunlar bölümüne bu index.html'i ayrı sayfa olarak koy (ör. /oyunlar/hangisi-once.html). Oyun sayacı 8 → 9.\n\nInstagram için hikâye metni: \"Yeni oyun: Hangisi Önce? 10 turda kaç yaparsın? Link bioda 🔗 Skorunu ekran görüntüsüyle bizi etiketleyerek paylaş!\"",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/hangisi-once-oyunu/01.jpg",
+"k": "merkez/galeri/hangisi-once-oyunu/t01.jpg",
+"w": 600,
+"h": 1000,
+"ad": "ekran.jpg"
+}
+],
+"eklendi": "2026-12-16T10:26"
+},
 {
 "id": "kronika-haftalik-1216",
 "baslik": "Kronika · 16 Aralık öğrenci görevleri",
