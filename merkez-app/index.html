@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DTM Merkez</title>
+<meta name="description" content="Dijital Tarih ve Medya Kulübü kontrol merkezi">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#06142b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DTM Merkez">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06142b;--bg2:#0a1f3a;--card:rgba(15,45,82,.62);--line:rgba(154,219,239,.16);--ink:#eef7fc;--mute:#9db7cf;--sky:#9adbef;--sky2:#4fb3de;--me:#ff6f59;--gold:#f2c14e;--ok:#3ddc97;--r:20px;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3,.disp{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.sky-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 80% -10%,#123e6e 0%,transparent 55%),radial-gradient(90% 60% at -10% 30%,#0e3357 0%,transparent 60%),var(--bg)}
+.sky-bg::before{content:"";position:absolute;inset:-50%;background-image:linear-gradient(rgba(154,219,239,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(154,219,239,.06) 1px,transparent 1px);background-size:44px 44px;transform:perspective(600px) rotateX(58deg) translateY(var(--gy,0));transform-origin:50% 0;mask-image:linear-gradient(to bottom,transparent 30%,#000 75%);animation:grid 18s linear infinite}
+@keyframes grid{to{--gy:44px;transform:perspective(600px) rotateX(58deg) translateY(44px)}}
+.wrap{max-width:1180px;margin:0 auto;padding:calc(14px + var(--safe-t)) 16px calc(96px + var(--safe-b))}
+/* top */
+.top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.top img{width:40px;height:40px;border-radius:12px}
+.top .nm{font-family:Unbounded;font-weight:700;font-size:17px;line-height:1.1}
+.top .nm small{display:block;font:500 12px Inter;color:var(--mute);letter-spacing:0}
+.live{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);background:var(--card);border:1px solid var(--line);padding:7px 12px;border-radius:99px;cursor:pointer}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(61,220,151,.7);animation:ping 2s infinite}
+.live.off .dot{background:var(--gold);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.hi{padding:6px 2px 0}
+.hi .greet{color:var(--sky);font-weight:600;margin:0 0 8px}
+.hi h1{font-size:clamp(30px,6.2vw,54px);line-height:1.04;font-weight:800}
+.hi h1 em{font-style:normal;color:var(--me)}
+.hi .msg{color:var(--mute);margin:14px 0 0;max-width:46ch}
+.orbbox{position:relative;display:grid;place-items:center;min-height:250px}
+.orb{width:min(250px,62vw);aspect-ratio:1;border-radius:50%;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#2a6fa8,#0d2c50 62%,#081a33);box-shadow:0 0 80px rgba(79,179,222,.35),inset 0 0 40px rgba(154,219,239,.25)}
+.orb::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from var(--a,0deg),transparent 0 60%,var(--sky) 75%,var(--me) 88%,transparent 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));animation:spin 6s linear infinite}
+.orb::after{content:"";position:absolute;inset:16%;border-radius:50%;border:1px dashed rgba(154,219,239,.35);animation:spin 40s linear infinite reverse}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg;rotate:360deg}}
+.orb::before{animation:spin2 5s linear infinite}
+@keyframes spin2{to{--a:360deg}}
+.orb .n{font-family:Unbounded;font-weight:800;font-size:clamp(54px,14vw,84px);line-height:1;text-shadow:0 0 30px rgba(154,219,239,.5)}
+.orb .l{font-size:13px;color:var(--sky);text-align:center;margin-top:4px;line-height:1.25}
+.orb .in{display:grid;justify-items:center;position:relative;z-index:1}
+/* next card */
+.next{grid-column:1/-1;background:linear-gradient(135deg,rgba(255,111,89,.18),rgba(15,45,82,.7) 55%);border:1px solid rgba(255,111,89,.45);border-radius:var(--r);padding:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.next small{color:var(--me);font-weight:700;font-size:13px}
+.next h2{font-size:clamp(19px,3.6vw,26px);line-height:1.15;margin:4px 0 6px}
+.next p{margin:0;color:var(--mute);font-size:15px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{min-height:48px;padding:0 20px;border-radius:14px;border:0;background:var(--me);color:#1b0904;font-weight:700;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;transition:transform .12s}
+.btn:active{transform:scale(.96)}
+.btn.g{background:rgba(154,219,239,.12);color:var(--ink);border:1px solid var(--line)}
+.btn.s{background:var(--sky);color:#06142b}
+.btn:focus-visible,.chip:focus-visible,.tab:focus-visible,.live:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+/* sections */
+section{margin-top:34px}
+.sh{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.sh h2{font-size:clamp(20px,3.4vw,26px)}
+.sh span{color:var(--mute);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+/* todo list */
+.todo{display:grid;gap:10px}
+.t{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.t .ck{width:30px;height:30px;border-radius:50%;border:2px solid var(--me);background:none;cursor:pointer;display:grid;place-items:center;padding:0}
+.t.done{opacity:.5}.t.done .ck{background:var(--ok);border-color:var(--ok)}
+.t.done .ck::after{content:"";width:8px;height:14px;border:solid #06142b;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.t h3{font:600 16px/1.3 Inter;margin:0}
+.t p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.t .due{font-size:12px;font-weight:700;color:var(--me)}
+.empty{color:var(--mute);text-align:center;padding:22px}
+/* week */
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 8px;min-height:170px}
+.day.today{border-color:var(--sky);box-shadow:0 0 0 1px var(--sky),0 0 30px rgba(154,219,239,.15)}
+.day b{display:flex;justify-content:space-between;font-size:13px;color:var(--sky);margin-bottom:8px}
+.day b i{font-style:normal;color:var(--mute);font-weight:500}
+.ev{font-size:12.5px;line-height:1.25;padding:6px 7px;border-radius:9px;margin-bottom:5px;border-left:3px solid var(--sky2);background:rgba(79,179,222,.10)}
+.ev.me{border-color:var(--me);background:rgba(255,111,89,.14)}
+.ev.post{border-color:var(--gold);background:rgba(242,193,78,.10)}
+.ev time{display:block;color:var(--mute);font-size:11.5px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.ring{display:flex;gap:14px;align-items:center}
+.ring svg{flex:none}
+.st h3{font:600 14px Inter;color:var(--mute);margin:0 0 4px}
+.st .big{font-family:Unbounded;font-weight:700;font-size:30px;line-height:1.05}
+.st p{margin:6px 0 0;color:var(--mute);font-size:14px}
+.up{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.up li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;font-size:14px;padding:6px 0;border-bottom:1px solid var(--line)}
+.up li:last-child{border:0}
+.up time{color:var(--gold);font-weight:600}
+/* quick links */
+.quick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.q{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;min-height:96px;transition:transform .15s,border-color .15s}
+.q:hover{border-color:var(--sky);transform:translateY(-2px)}
+.q svg{width:26px;height:26px;color:var(--sky)}
+.q b{font-weight:600}
+.q span{font-size:13px;color:var(--mute)}
+/* commands */
+.cmds{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.cmd{display:flex;flex-direction:column;gap:8px}
+.cmd .w{font-size:12.5px;font-weight:700;color:var(--sky)}
+.cmd.me .w{color:var(--me)}
+.cmd h3{font:600 17px/1.25 Inter;margin:0}
+.cmd p{margin:0;color:var(--mute);font-size:14px}
+.cmd details summary{cursor:pointer;color:var(--mute);font-size:13px}
+.cmd pre{white-space:pre-wrap;font:13px/1.45 ui-monospace,Consolas,monospace;background:rgba(6,20,43,.7);padding:10px;border-radius:10px;margin:8px 0 0}
+.cmd .acts{margin-top:auto}
+.cmd .btn{min-height:44px;font-size:15px;padding:0 16px}
+/* setup */
+.setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.setup h3{font:700 17px Inter;margin:0 0 6px}
+.setup p{margin:0 0 12px;color:var(--mute);font-size:14.5px}
+.setup ol{margin:0 0 12px;padding-left:20px;color:var(--mute);font-size:14.5px}
+/* tab bar */
+.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + var(--safe-b));display:flex;gap:4px;padding:6px;border-radius:22px;background:rgba(8,26,51,.82);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);z-index:10;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.tab{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:64px;padding:7px 10px;border-radius:16px;font-size:11.5px;color:var(--mute);text-decoration:none;font-weight:600}
+.tab svg{width:22px;height:22px}
+.tab.on{background:rgba(154,219,239,.14);color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(92px + var(--safe-b));transform:translate(-50%,20px);background:var(--ok);color:#06142b;font-weight:700;padding:12px 18px;border-radius:14px;opacity:0;transition:.25s;z-index:20;max-width:92vw;text-align:center;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.sheet{position:fixed;inset:0;z-index:30;background:rgba(3,10,22,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;align-items:end;justify-items:center}
+.sheet[hidden]{display:none}
+.sh-in{position:relative;width:min(560px,100%);background:#0c2647;border:1px solid var(--line);border-radius:24px 24px 0 0;padding:22px 18px calc(22px + var(--safe-b));max-height:88vh;overflow:auto;animation:up .22s ease-out}
+@media(min-width:700px){.sheet{align-items:center}.sh-in{border-radius:24px}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sh-in small{color:var(--me);font-weight:700;font-size:13px}
+.sh-in h2{font-size:24px;margin:4px 40px 6px 0;line-height:1.15}
+.sh-in p{color:var(--mute);margin:0 0 12px}
+.sh-in ol{margin:0 0 12px;padding-left:22px;display:grid;gap:8px;font-size:16px}
+.sh-in pre{white-space:pre-wrap;font:13px/1.45 ui-monospace,Consolas,monospace;background:rgba(6,20,43,.8);padding:10px;border-radius:10px;user-select:all;-webkit-user-select:all}
+.sh-in details{margin-bottom:14px;color:var(--mute);font-size:14px}
+.sh-x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:18px;cursor:pointer}
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px 14px;padding:0 18px 4px}
+.strip[hidden],.files[hidden],.msgb[hidden],#shS[hidden]{display:none}
+.strip a,.strip video{flex:0 0 72%;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:#06142b}
+.strip img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+.strip video{aspect-ratio:9/16;max-height:60vh;flex-basis:auto;width:min(72%,300px)}
+.files{display:grid;gap:8px;margin:0 0 14px}
+.file{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:rgba(154,219,239,.08);border:1px solid var(--line);text-decoration:none;min-height:56px}
+.file b{display:block;font-weight:600}.file small{color:var(--mute);font-size:13px}
+.fi{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:11px;background:var(--me);color:#1b0904}
+.fi.pdf::after{content:"PDF"}.fi.klasor{background:var(--gold)}.fi.klasor::after{content:"▤";font-size:18px}.fi.link{background:var(--sky)}.fi.link::after{content:"↗";font-size:18px;color:#06142b}
+.msgb{background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.4);border-radius:14px;padding:12px;margin:0 0 14px}
+.msgb small{color:var(--ok);font-weight:700}.msgb p{color:var(--ink)!important;margin:6px 0 10px!important}
+.msgb .btn{min-height:44px;font-size:15px}
+.tt{cursor:pointer}.att{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:600;color:var(--sky);background:rgba(154,219,239,.1);padding:3px 9px;border-radius:99px}
+.up li{grid-template-columns:52px minmax(0,1fr)!important;align-items:center;cursor:pointer}
+.up li img,.up .vth{width:52px;height:52px;border-radius:10px;object-fit:cover;display:grid;place-items:center;background:rgba(255,111,89,.2);color:var(--me)}
+.up li time{display:block;font-size:13px}
+.projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.pj{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;min-height:72px;border-left:4px solid var(--sky2)}
+.pj span{font-size:13.5px;color:var(--mute)}
+.pj:hover{border-color:var(--sky)}
+.inst-bar{display:none;align-items:center;gap:10px;background:rgba(154,219,239,.12);border:1px solid var(--sky);border-radius:16px;padding:12px 14px;margin-bottom:16px;font-size:14.5px}
+.inst-bar b{display:block}
+.inst-bar.on{display:flex}
+.foot{color:var(--mute);font-size:13px;margin-top:40px;text-align:center}
+@media(max-width:820px){
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .orbbox{min-height:0;order:-1;justify-items:start;padding:16px 0 4px 16px}
+ .orb{width:150px}.orb .n{font-size:52px}.orb .l{font-size:11.5px}
+ .hi{padding:0}
+ .next{grid-template-columns:minmax(0,1fr)}
+ .week{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-inline:-16px;padding-inline:16px}
+ .day{flex:0 0 46%;scroll-snap-align:start;min-height:150px}
+ .stats{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:821px){.hero .orbbox{grid-row:1}.hero .hi{grid-row:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sky-bg" aria-hidden="true"></div>
+<div class="wrap">
+ <div class="top">
+  <img src="icons/icon-192.png" alt="">
+  <div class="nm">DTM Merkez<small>Dijital Tarih ve Medya Kulübü</small></div>
+  <button class="live" id="live" title="Yenile"><span class="dot"></span><span id="livet">Bağlanıyor…</span></button>
+ </div>
+
+ <div class="inst-bar" id="ibar"><div style="flex:1"><b>Telefonuna uygulama olarak ekle</b><span id="ibarT"></span></div><button class="btn s" id="ibarB" style="min-height:44px;padding:0 14px">Ekle</button></div>
+ <div class="hero" id="bugun">
+  <div class="hi">
+   <p class="greet" id="greet">Merhaba Berke</p>
+   <h1 id="head">Kulüp yayında.</h1>
+   <p class="msg" id="msg"></p>
+  </div>
+  <div class="orbbox"><div class="orb"><div class="in"><div class="n" id="orbn">0</div><div class="l" id="orbl">iş seni<br>bekliyor</div></div></div></div>
+  <div class="next" id="next"></div>
+ </div>
+
+ <section>
+  <div class="sh"><h2>Bekleyenler</h2><span id="todoc"></span></div>
+  <div class="card todo" id="todo"></div>
+ </section>
+
+ <section id="hafta">
+  <div class="sh"><h2>Bu hafta</h2><span id="weekr"></span></div>
+  <div class="week" id="week"></div>
+  <div class="legend"><span><i style="background:var(--me)"></i>Senin işin</span><span><i style="background:var(--sky2)"></i>Claude kendisi yapıyor</span><span><i style="background:var(--gold)"></i>Paylaşım</span></div>
+ </section>
+
+ <section>
+  <div class="sh"><h2>Kulübün nabzı</h2></div>
+  <div class="stats">
+   <div class="card st ring" id="mc"></div>
+   <div class="card st" id="kr"></div>
+   <div class="card st"><h3>Sıradaki paylaşımlar</h3><ul class="up" id="up"></ul></div>
+  </div>
+ </section>
+
+ <section>
+  <div class="sh"><h2>Projeler</h2><span>Dokun, Claude'daki işi aç.</span></div>
+  <div class="projs" id="proj"></div>
+ </section>
+
+ <section>
+  <div class="sh"><h2>Tek dokunuş</h2></div>
+  <div class="quick" id="quick"></div>
+ </section>
+
+ <section id="komutlar">
+  <div class="sh"><h2>Komutlar</h2><span>Başlat'a dokun: komut kopyalanır, Claude açılır, yapıştır.</span></div>
+  <div class="cmds" id="cmds"></div>
+ </section>
+
+ <section id="kurulum">
+  <div class="sh"><h2>Kurulum</h2><span>Bir kez yap, unut.</span></div>
+  <div class="setup">
+   <div class="card"><h3>Telefona bildirim</h3><p>Hatırlatmalar telefonunun takvimine düşer; saati gelince bildirim gelir. Claude yeni bir acil iş eklerse o da takvime girer.</p>
+    <div class="acts"><a class="btn" id="ical">iPhone'a ekle</a><a class="btn g" id="gcal" target="_blank" rel="noopener">Google Takvim</a></div></div>
+   <div class="card"><h3>Ana ekrana uygulama olarak ekle</h3>
+    <ol id="inst"><li>iPhone: Safari'de Paylaş düğmesi, sonra "Ana Ekrana Ekle".</li><li>Android: Chrome'da ⋮ menüsü, sonra "Uygulamayı yükle".</li><li>Bilgisayar: adres çubuğundaki yükle simgesi.</li></ol>
+    <div class="acts"><button class="btn s" id="install" hidden>Şimdi yükle</button></div></div>
+   <div class="card"><h3>Masaüstü paneli</h3><p>Site yayını bilgisayar istiyor. Masaüstündeki DTM-Panel'i aç: 1 kulüp sitesi, 2 Kronika, 5 haftalık PDF'ler.</p></div>
+  </div>
+ </section>
+ <p class="foot">DTM Merkez · @dijitaltarihmedya · <span id="ver"></span></p>
+</div>
+
+<nav class="tabs" aria-label="Bölümler">
+ <a class="tab on" href="#bugun" data-s="bugun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bugün</a>
+ <a class="tab" href="#hafta" data-s="hafta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Hafta</a>
+ <a class="tab" href="#komutlar" data-s="komutlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Komut</a>
+ <a class="tab" href="#kurulum" data-s="kurulum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg>Bildirim</a>
+</nav>
+<div class="sheet" id="sheet" hidden><div class="sh-in" role="dialog" aria-modal="true" aria-labelledby="shT">
+ <button class="sh-x" id="shX" aria-label="Kapat">✕</button>
+ <small id="shK">ŞİMDİ YAP</small><h2 id="shT"></h2><p id="shW"></p>
+ <div class="strip" id="shM" hidden></div>
+ <ol id="shS"></ol>
+ <div class="files" id="shF" hidden></div>
+ <div class="msgb" id="shMsg" hidden><small>Öğrencilere gidecek mesaj</small><p id="shMsgT"></p><button class="btn g" id="shMsgC">Mesajı kopyala</button></div>
+ <details id="shCw"><summary>Claude'a gidecek komut</summary><pre id="shC"></pre></details>
+ <div class="acts"><a class="btn" id="shGo" href="https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ" target="_blank" rel="noopener">Kopyala ve Claude'u aç</a><a class="btn g" id="shWa" href="https://wa.me/" target="_blank" rel="noopener" hidden>WhatsApp'ı aç</a><a class="btn g" id="shP" href="#" target="_blank" rel="noopener" hidden>Claude'daki işi gör</a><button class="btn s" id="shDone">Bitti</button></div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const VER='v4 · 16 Aralık 2026';
+const PROJ='https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ';
+const RAW='https://raw.githubusercontent.com/berkey246-coder/proje/main/merkez/';
+const ICS=RAW+'hatirlatmalar.ics';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+
+const CMD={
+ 'site':{steps:['Bilgisayarda masaüstündeki DTM-Panel\'i aç.','1\'e bas. Pencerede BITTI yazınca kapat.','Buraya dön, Bitti\'ye dokun.'],me:1,when:'Ayın ilk Pazartesisi',title:'Kulüp sitesini yayınla',what:'Claude paketi İndirilenler\'e koyar, sen DTM-Panel\'de 1\'e basarsın.',cmd:'Yapıyorum: Kulüp sitesi yayını. Web Sitesi projesinde kulüp sitesinin en yeni site-yayin-*.zip paketini bilgisayarımdaki İndirilenler klasörüne koy. Ben DTM-Panel.bat\'ta 1\'e basıp "yayınlandı" yazınca dijitaltarihmedya.netlify.app\'i kontrol et, DTM Merkez durumunu güncelle.'},
+ 'kronika-site':{steps:['Bilgisayarda masaüstündeki DTM-Panel\'i aç.','2\'ye bas. Pencerede BITTI yazınca kapat.','Buraya dön, Bitti\'ye dokun.'],me:1,when:'Kronika sitesi değişince',title:'Kronika sitesini yayınla',what:'Paket İndirilenler\'e gelir, DTM-Panel\'de 2.',cmd:'Yapıyorum: Kronika sitesi yayını. Web Sitesi projesinde Kronika sitesinin en yeni kronika-site-yayin*.zip paketini bilgisayarımdaki İndirilenler klasörüne koy. Ben DTM-Panel.bat\'ta 2\'ye basıp "yayınlandı" yazınca kronika-dergi.netlify.app\'i kontrol et.'},
+ 'kronika-pdf':{steps:['PDF\'ler bilgisayarda İndirilenler > Kronika-bu-hafta klasöründe (DTM-Panel 5).','WhatsApp\'ta her öğrenciye kendi PDF\'ini at.','Bitti\'ye dokun. PDF\'ler yoksa aşağıdan Claude\'a ilet.'],wa:1,me:1,when:'Her Salı 19.30',title:'Kronika PDF\'lerini gönder',what:'PDF\'ler İndirilenler > Kronika-bu-hafta\'ya gelir; WhatsApp\'tan 4 öğrenciye atarsın.',cmd:'Yapıyorum: Kronika PDF\'leri. Web Sitesi projesinde bu haftanın Kronika görev PDF\'lerini (/mnt/project-files/kronika/haftalik/ en yeni klasör) bilgisayarımda İndirilenler\\Kronika-bu-hafta klasörüne koy (eskileri kaldır) ve her öğrenciye atacağım kısa WhatsApp mesajını yaz.'},
+ 'cevaplar':{steps:['Komutu kopyala, Claude\'u aç.','Komutun altına öğrencilerden gelenleri yapıştır ya da fotoğraf ekle, gönder.'],me:1,when:'Her Çarşamba kulüpten sonra',title:'Öğrenci cevaplarını ilet',what:'WhatsApp\'tan gelenleri Claude\'a atarsın; arşive girer, eksikler söylenir.',cmd:'Yapıyorum: Öğrenci cevapları. Kronika için öğrencilerden WhatsApp\'ta gelenleri aşağıya ekliyorum. Web Sitesi projesindeki Kronika sistemine işle, arşive koy, kim eksik söyle:\n'},
+ 'bulten':{me:1,when:'Ayın son Pazartesisi',title:'Bülten mailini onayla',what:'Aylık DTM Bülten ve idare maili hazırlanır; karttaki Gönder\'e basarsın.',cmd:'Yapıyorum: Bülten maili. Web Sitesi projesinde bu ayın DTM Bülten sayısı ve idareye gidecek mail hazırsa göster, gönder kartını aç. Hazır değilse şimdi hazırla.'},
+ 'klip':{me:1,when:'Çekim olunca',title:'Klipleri Claude\'a gönder',what:'Koridor Röportajı ve Tarih Molası çekimlerini at; kurgulanıp planlanır.',steps:['Komutu kopyala, Claude\'u aç.','Komutun altına videoları ekle, gönder.'],cmd:'Yapıyorum: Klipler. Röportaj ve kulüp videoları işi için çekilen klipleri ekliyorum. Web Sitesi projesinde kurgula, kulüp formatına uygula ve Metricool sınırını aşmadan planla:\n'},
+ 'ozet':{me:0,when:'Her Pazartesi 09.15',title:'Haftalık özet',what:'Paylaşılanlar, Metricool sayacı, senden beklenenler.',cmd:'Web Sitesi projesinde bu haftanın özetini çıkar: her iş ne durumda, bu ay Metricool kaç/20, bu hafta benden beklenen ne var. Kısa yaz.'},
+ 'paylasim':{me:0,when:'Her Pazartesi 10.13',title:'Paylaşım akışı',what:'Tarihte Bu Hafta, TYT Rota, Maarif serisi hazırlanıp planlanır.',cmd:'Web Sitesi projesinde haftalık paylaşım akışını şimdi çalıştır (Metricool ayda 20\'yi geçmesin) ve ne planladığını söyle.'},
+ 'hizli':{me:0,when:'Her Salı 17.37',title:'Hızlı seriler',what:'Doğru mu Yanlış mı (Cuma) ve Kim Bu? (iki haftada bir) planlanır.',cmd:'Web Sitesi projesinde bu haftanın Doğru mu Yanlış mı ve sırası geldiyse Kim Bu? gönderilerini hazırlayıp planla.'},
+ 'kronika':{me:0,when:'Her Salı 18.35',title:'Kronika hazırlığı',what:'4 öğrencinin yeni haftalık görev PDF\'leri hazırlanır.',cmd:'Web Sitesi projesinde Kronika haftalık kontrolünü şimdi çalıştır ve öğrencilerin bu haftaki PDF\'lerini hazırla.'},
+ 'durum':{me:1,when:'İstediğin zaman',title:'Benden ne bekleniyor?',what:'Bütün işlerde seni bekleyen ne varsa tek listede.',cmd:'Web Sitesi projesinde şu an benim yapmam gereken her şeyi kısa bir liste olarak ver: ne, nerede, tek tuşla nasıl yaparım. DTM Merkez durumunu da güncelle.'},
+ 'fikir':{me:1,when:'Aklına gelince',title:'Yeni fikir ver',what:'Bir fikrini yaz, Claude plana koysun.',cmd:'Yeni bir kulüp fikrim var, Web Sitesi projesinde değerlendir ve uygunsa plana koy:\n'}
+};
+// haftalık ritim: g=gün (0=Pzt), s=saat, k=tür(me/auto/post), c=komut
+const WEEK=[
+ {g:0,s:'09.15',t:'Haftalık özet',k:'auto',c:'ozet'},{g:0,s:'10.13',t:'Paylaşım akışı',k:'auto',c:'paylasim'},{g:0,s:'19.00',t:'Tarihte Bu Hafta',k:'post'},
+ {g:0,s:'18.00',t:'Site yayını (ayın ilki)',k:'me',c:'site',m:'first'},{g:0,s:'18.00',t:'Bülten maili (ayın sonu)',k:'me',c:'bulten',m:'last'},
+ {g:1,s:'17.37',t:'Hızlı seriler',k:'auto',c:'hizli'},{g:1,s:'18.35',t:'Kronika hazırlığı',k:'auto',c:'kronika'},{g:1,s:'19.30',t:'Kronika PDF\'leri',k:'me',c:'kronika-pdf'},
+ {g:2,s:'Ders',t:'Kulüp saati',k:'me'},{g:2,s:'17.00',t:'Öğrenci cevapları',k:'me',c:'cevaplar'},
+ {g:3,s:'19.00',t:'Kim Bu? / TYT Rota',k:'post'},
+ {g:4,s:'19.00',t:'Doğru mu, Yanlış mı?',k:'post'},{g:4,s:'19.05',t:'Hikâye anketi',k:'post'}
+];
+const FALLBACK={guncelleme:null,mesaj:'',metricool:{ay:'Bu ay',kullanilan:0,sinir:20},kronika:{sayi:'Sayı 1',baslik:'İlk Anayasa, İlk Sayı',yayin:'2027-01-20',siradaki:''},bekleyen:[],yaklasan:[]};
+const D=['Pzt','Salı','Çar','Per','Cuma','Cmt','Paz'];
+const today=new Date();
+const dow=(today.getDay()+6)%7;
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const isFirstMon=d=>d.getDate()<=7, isLastMon=d=>d.getDate()+7>new Date(d.getFullYear(),d.getMonth()+1,0).getDate();
+let DATA=store.get('dtm-data',FALLBACK);
+let done=store.get('dtm-done',{});
+
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2600)}
+function copyText(t){
+ let ok=false;const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,t.length);
+ try{ok=document.execCommand('copy')}catch(_){}ta.remove();
+ if(navigator.clipboard)navigator.clipboard.writeText(t).catch(()=>{});
+ return ok||!!navigator.clipboard;
+}
+let cur=null;
+let curTask=null;
+function fill(o){
+ $('shK').textContent=o.kicker||'ŞİMDİ YAP';$('shT').textContent=o.title||'';$('shW').textContent=o.what||'';
+ $('shS').innerHTML=(o.steps||[]).map(x=>'<li>'+esc(x)+'</li>').join('');$('shS').hidden=!(o.steps||[]).length;
+ const md=(o.video?['<video src="'+esc(o.video)+'" controls playsinline preload="metadata"></video>']:[]).concat((o.medya||[]).map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener"><img src="'+esc(u)+'" alt="" loading="lazy"></a>'));
+ $('shM').innerHTML=md.join('');$('shM').hidden=!md.length;
+ const F={pdf:'PDF · dokun, aç, paylaş',klasor:'Drive klasörü',link:'Bağlantı'};
+ $('shF').innerHTML=(o.files||[]).map(f=>'<a class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener"><i class="fi '+esc(f.tip)+'"></i><span><b>'+esc(f.ad)+'</b><small>'+(F[f.tip]||'Aç')+'</small></span></a>').join('');$('shF').hidden=!(o.files||[]).length;
+ $('shMsg').hidden=!o.mesaj;if(o.mesaj)$('shMsgT').textContent=o.mesaj;
+ $('shWa').hidden=!(o.wa||o.mesaj);$('shWa').href=o.mesaj?'https://wa.me/?text='+encodeURIComponent(o.mesaj):'https://wa.me/';
+ $('shCw').hidden=!o.cmd;$('shC').textContent=o.cmd||'';
+ $('shGo').hidden=!o.cmd;const sec=o.steps&&o.steps.length&&!/Claude/.test(o.steps[0]);
+ $('shGo').textContent=sec?'Claude\'a ilet (gerekirse)':'Kopyala ve Claude\'u aç';$('shGo').className=sec?'btn g':'btn';
+ $('shP').hidden=!o.proje;if(o.proje)$('shP').href=o.proje;
+ $('shDone').hidden=!o.canDone;
+ $('sheet').hidden=false;document.body.style.overflow='hidden';$('sheet').querySelector('.sh-in').scrollTop=0;
+}
+function start(id){const c=CMD[id];if(!c)return;cur=id;curTask=null;fill({title:c.title,what:c.what,steps:c.steps||['Aşağıdaki düğmeye dokun: komut kopyalanır ve Claude açılır.','Claude\'da mesaj kutusuna basılı tut, Yapıştır de, gönder.'],cmd:c.cmd,wa:c.wa,canDone:!!todos().find(x=>x.komut===id&&!done[x.id])})}
+function openTask(tid){const t=todos().find(x=>x.id===tid);if(!t)return;const c=CMD[t.komut]||{};cur=t.komut||null;curTask=t.id;
+ fill({kicker:'ŞİMDİ YAP · '+fmtDue(t.son),title:t.baslik,what:t.aciklama,steps:c.steps,cmd:c.cmd,wa:c.wa,files:t.dosyalar,mesaj:t.mesaj,proje:t.proje,medya:t.medya,canDone:!done[t.id]})}
+function openPost(i){const p=(DATA.yaklasan||[])[i];if(!p)return;cur=null;curTask=null;
+ const T={ig:'Instagram gönderisi',reel:'Reels + YouTube Shorts',story:'Instagram hikâyesi'};
+ fill({kicker:new Date(p.t.slice(0,10)+'T12:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'})+' '+p.t.slice(11,16)+' · '+(T[p.tur]||'Paylaşım'),title:p.baslik,what:(p.metin||'')+' Claude planladı, kendiliğinden paylaşılacak.',medya:p.medya,video:p.video,proje:p.proje})}
+function closeSheet(){$('sheet').hidden=true;document.body.style.overflow='';cur=null}
+function copy(id){toast(copyText(CMD[id].cmd)?'Kopyalandı':'Kopyalanamadı, komutu basılı tutup kopyala')}
+
+function weekDates(){const m=new Date(today);m.setDate(today.getDate()-dow);return D.map((_,i)=>{const x=new Date(m);x.setDate(m.getDate()+i);return x})}
+function routineToday(){
+ const wd=weekDates()[dow];
+ return WEEK.filter(w=>w.g===dow&&w.k==='me'&&w.c&&(!w.m||(w.m==='first'?isFirstMon(wd):isLastMon(wd)))).map(w=>({id:'r-'+w.c+'-'+ymd(today),baslik:CMD[w.c].title,aciklama:'Bugün '+w.s+'. '+CMD[w.c].what,son:ymd(today),komut:w.c}));
+}
+function todos(){return [...(DATA.bekleyen||[]),...routineToday()]}
+function fmtDue(s){if(!s)return'';const d=new Date(s+'T12:00');const diff=Math.round((d-new Date(ymd(today)+'T12:00'))/864e5);return diff<0?'Gecikti':diff===0?'Bugün':diff===1?'Yarın':d.toLocaleDateString('tr-TR',{day:'numeric',month:'long'})}
+
+function render(){
+ const h=today.getHours();
+ $('greet').textContent=(h<5?'İyi geceler':h<12?'Günaydın':h<18?'İyi günler':'İyi akşamlar')+', Berke';
+ const list=todos(), open=list.filter(t=>!done[t.id]);
+ $('orbn').textContent=open.length;
+ $('orbl').innerHTML=open.length?'iş seni<br>bekliyor':'her şey<br>yolunda';
+ $('head').innerHTML=open.length?'Senden <em>'+open.length+' iş</em> bekliyor.':'Bugün senden bir şey <em>beklemiyor</em>.';
+ $('msg').textContent=DATA.mesaj||'Claude paylaşımları, Kronika hazırlığını ve özetleri kendisi yürütüyor.';
+ const n=open[0];
+ $('next').innerHTML=n?'<div><small>SIRADAKİ · '+esc(fmtDue(n.son))+'</small><h2>'+esc(n.baslik)+'</h2><p>'+esc(n.aciklama)+'</p></div><div class="acts">'+'<button class="btn" data-task="'+esc(n.id)+'">Aç ve başla</button>'+'<button class="btn g" data-done="'+esc(n.id)+'">Bitti</button></div>'
+  :'<div><small>SIRADAKİ</small><h2>Boş zaman. Bir fikrin mi var?</h2><p>Aklına gelen bir şeyi Claude\'a yaz, plana koysun.</p></div><div class="acts"><button class="btn" data-start="fikir">Fikir ver</button></div>';
+ $('todoc').textContent=open.length+' açık';
+ $('todo').innerHTML=list.length?list.map(t=>'<div class="t'+(done[t.id]?' done':'')+'"><button class="ck" data-done="'+esc(t.id)+'" aria-label="Bitti olarak işaretle"></button><div class="tt" data-task="'+esc(t.id)+'"><span class="due">'+esc(fmtDue(t.son))+'</span><h3>'+esc(t.baslik)+'</h3><p>'+esc(t.aciklama)+'</p>'+((t.dosyalar||[]).length?'<span class="att">'+t.dosyalar.length+' dosya'+(t.mesaj?' · hazır mesaj':'')+'</span>':'')+'</div><button class="btn g" data-task="'+esc(t.id)+'" style="min-height:44px;padding:0 14px">Aç</button></div>').join(''):'<div class="empty">Bekleyen iş yok.</div>';
+ const wd=weekDates();
+ $('weekr').textContent=wd[0].toLocaleDateString('tr-TR',{day:'numeric',month:'short'})+' – '+wd[6].toLocaleDateString('tr-TR',{day:'numeric',month:'short'});
+ const posts=(DATA.yaklasan||[]);
+ $('week').innerHTML=wd.map((d,i)=>{
+  let ev=WEEK.filter(w=>w.g===i&&w.k!=='post'&&(!w.m||(w.m==='first'?isFirstMon(d):isLastMon(d))));
+  const ps=posts.filter(p=>p.t.slice(0,10)===ymd(d)).map(p=>({s:p.t.slice(11,16).replace(':','.'),t:p.baslik,k:'post'}));
+  const all=[...ev,...(ps.length?ps:WEEK.filter(w=>w.g===i&&w.k==='post'))].sort((a,b)=>a.s.localeCompare(b.s));
+  return '<div class="day'+(i===dow?' today':'')+'"><b>'+D[i]+'<i>'+d.getDate()+'</i></b>'+(all.length?all.map(e=>'<div class="ev '+(e.k==='me'?'me':e.k==='post'?'post':'')+'"><time>'+esc(e.s)+'</time>'+esc(e.t)+'</div>').join(''):'<div class="ev" style="opacity:.5">Dinlen</div>')+'</div>'}).join('');
+ const m=DATA.metricool||FALLBACK.metricool, pct=Math.min(1,m.kullanilan/m.sinir), C=2*Math.PI*34;
+ $('mc').innerHTML='<svg width="88" height="88" viewBox="0 0 88 88" aria-hidden="true"><circle cx="44" cy="44" r="34" fill="none" stroke="rgba(154,219,239,.15)" stroke-width="9"/><circle cx="44" cy="44" r="34" fill="none" stroke="'+(pct>=.9?'var(--me)':'var(--sky)')+'" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+(C*pct)+' '+C+'" transform="rotate(-90 44 44)"/></svg><div><h3>Metricool · '+esc(m.ay)+'</h3><div class="big">'+m.kullanilan+'<span style="font-size:18px;color:var(--mute)">/'+m.sinir+'</span></div><p>Ücretsiz planda '+(m.sinir-m.kullanilan)+' paylaşım hakkı kaldı.</p></div>';
+ const k=DATA.kronika||FALLBACK.kronika, kd=Math.ceil((new Date(k.yayin+'T09:00')-today)/864e5);
+ $('kr').innerHTML='<h3>Kronika · '+esc(k.sayi)+'</h3><div class="big">'+(kd>0?kd+' gün':'Yayında')+'</div><p>"'+esc(k.baslik)+'" · '+new Date(k.yayin+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long'})+'</p>'+(k.siradaki?'<p style="color:var(--sky)">'+esc(k.siradaki)+'</p>':'');
+ const nowS=ymd(today)+'T'+String(today.getHours()).padStart(2,'0')+':'+String(today.getMinutes()).padStart(2,'0');
+ const up=posts.filter(p=>p.t>=nowS).slice(0,6);
+ $('up').innerHTML=up.length?up.map(p=>'<li data-post="'+posts.indexOf(p)+'">'+(p.medya&&p.medya[0]?'<img src="'+esc(p.medya[0])+'" alt="" loading="lazy">':'<span class="vth">▶</span>')+'<div><time>'+new Date(p.t.slice(0,10)+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'short'})+' '+p.t.slice(11,16)+'</time><span>'+esc(p.baslik)+'</span></div></li>').join(''):'<li><span style="grid-column:1/-1;color:var(--mute)">Pazartesi akışı yenilerini planlayacak.</span></li>';
+ $('proj').innerHTML=(DATA.projeler||[]).map(p=>'<a class="pj" href="'+esc(p.url)+'" target="_blank" rel="noopener"><b>'+esc(p.ad)+'</b><span>'+esc(p.durum)+'</span></a>').join('')||'<div class="empty">Yükleniyor…</div>';
+ const g=DATA.guncelleme?new Date(DATA.guncelleme):null;
+ if(g){const mins=Math.max(0,Math.round((Date.now()-g)/6e4));$('livet').textContent='Claude · '+(mins<2?'az önce':mins<60?mins+' dk önce':mins<1440?Math.round(mins/60)+' sa önce':Math.round(mins/1440)+' gün önce')}
+}
+function renderStatic(){
+ const I={claude:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/>',web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',news:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/>',ig:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',up:'<path d="M12 16V4M6 10l6-6 6 6M4 20h16"/>',wa:'<path d="M4 20l1.5-4A8 8 0 1 1 8 18.5z"/>'};
+ const Q=[['Claude\'a git','Proje ve tüm işler',PROJ,'claude'],['Kulüp sitesi','dijitaltarihmedya','https://dijitaltarihmedya.netlify.app','web'],['Kronika','kronika-dergi','https://kronika-dergi.netlify.app','news'],['Instagram','@dijitaltarihmedya','https://www.instagram.com/dijitaltarihmedya/','ig'],['Metricool','Paylaşım takvimi','https://app.metricool.com','cal'],['Netlify','Site yayınları','https://app.netlify.com','up'],['WhatsApp','Öğrencilere gönder','https://web.whatsapp.com','wa']];
+ $('quick').innerHTML=Q.map(q=>'<a class="q" href="'+q[2]+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+I[q[3]]+'</svg><b>'+q[0]+'</b><span>'+q[1]+'</span></a>').join('');
+ $('cmds').innerHTML=Object.entries(CMD).map(([id,c])=>'<div class="card cmd'+(c.me?' me':'')+'"><span class="w">'+esc(c.when)+(c.me?' · senin işin':' · Claude yapar')+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.what)+'</p><details><summary>Komutu gör</summary><pre>'+esc(c.cmd)+'</pre></details><div class="acts"><button class="btn'+(c.me?'':' s')+'" data-start="'+id+'">'+(c.me?'Başlat':'Şimdi çalıştır')+'</button><button class="btn g" data-copy="'+id+'">Kopyala</button></div></div>').join('');
+ $('ical').href=ICS.replace('https://','webcal://');
+ $('gcal').href='https://calendar.google.com/calendar/r?cid='+encodeURIComponent(ICS.replace('https://','webcal://'));
+ $('ver').textContent=VER;
+}
+async function load(){
+ const L=$('live');
+ try{const r=await fetch(RAW+'durum.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();store.set('dtm-data',DATA);L.classList.remove('off')}
+ catch(_){L.classList.add('off');$('livet').textContent='Çevrimdışı · son bilinen durum'}
+ render();
+}
+document.addEventListener('click',e=>{
+ const tk=e.target.closest('[data-task]');if(tk){openTask(tk.dataset.task);return}
+ const po=e.target.closest('[data-post]');if(po){openPost(+po.dataset.post);return}
+ const s=e.target.closest('[data-start]');if(s){start(s.dataset.start);return}
+ const c=e.target.closest('[data-copy]');if(c){copy(c.dataset.copy);return}
+ const d=e.target.closest('[data-done]');if(d){const id=d.dataset.done;done[id]=!done[id];if(!done[id])delete done[id];store.set('dtm-done',done);render();if(done[id])toast('Harika, bir iş daha bitti.');return}
+ if(e.target.closest('#shMsgC')){toast(copyText($('shMsgT').textContent)?'Mesaj kopyalandı':'Kopyalanamadı');return}
+ if(e.target.closest('#shGo')){if(cur)toast(copyText(CMD[cur].cmd)?'Komut kopyalandı. Claude\'da yapıştır.':'Komutu basılı tutup kopyala');return}
+ if(e.target.closest('#shX')||e.target.id==='sheet'){closeSheet();return}
+ if(e.target.closest('#shDone')){const t=curTask?todos().find(x=>x.id===curTask):todos().find(x=>x.komut===cur&&!done[x.id]);if(t){done[t.id]=true;store.set('dtm-done',done);render()}closeSheet();toast('Harika, bir iş daha bitti.');return}
+ if(e.target.closest('#live')){$('livet').textContent='Yenileniyor…';load()}
+});
+const secs=['bugun','hafta','komutlar','kurulum'];
+const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting)document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.s===en.target.id))},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(id=>io.observe($(id)));
+let dp;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;$('install').hidden=false});
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent), mob=/android|iphone|ipad|ipod/i.test(navigator.userAgent);
+if(mob&&!standalone&&!store.get('dtm-ibar-x',false)){$('ibar').classList.add('on');$('ibarT').textContent=ios?'Safari\'de alttaki Paylaş düğmesi, sonra "Ana Ekrana Ekle".':'Tarayıcı menüsü (⋮ ya da ≡), sonra "Ana ekrana ekle" ya da "Uygulamayı yükle".'}
+$('ibarB').addEventListener('click',async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null;$('ibar').classList.remove('on')}else{toast(ios?'Paylaş > Ana Ekrana Ekle':'Menü > Ana ekrana ekle');store.set('dtm-ibar-x',true)}});
+addEventListener('appinstalled',()=>$('ibar').classList.remove('on'));
+$('install').addEventListener('click',async()=>{if(!dp)return;dp.prompt();await dp.userChoice;dp=null;$('install').hidden=true});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+renderStatic();render();load();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>

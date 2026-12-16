@@ -1,0 +1,17 @@
+name: DTM Merkez yayinla
+on:
+  push:
+    branches: [main]
+    paths: ['merkez-app/**']
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: merkez-app
+      - name: Netlify'a yukle
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: npx -y netlify-cli@17 deploy --prod --dir merkez-app --site 0c6fb88c-0654-407d-ab7e-1b3a8a2dccc0 --message "GitHub otomatik yayin"
