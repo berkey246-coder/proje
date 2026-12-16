@@ -18,7 +18,8 @@ jobs:
           echo "anahtar uzunlugu: ${#T}"
           code=$(curl -s -o /tmp/s.json -w '%{http_code}' -H "Authorization: Bearer $T" "https://api.netlify.com/api/v1/sites?per_page=100")
           echo "HTTP $code"
-          jq -r '.[]?|.name' /tmp/s.json 2>/dev/null | head -20 || true
+          echo "site sayisi: $(jq 'length' /tmp/s.json)"; jq -r '.[]?|.name' /tmp/s.json | head -20
+          curl -s -H "Authorization: Bearer $T" https://api.netlify.com/api/v1/accounts | jq -r '.[]?|"takim: "+.slug'
       - name: Netlify'a yukle
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
