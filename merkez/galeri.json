@@ -1,6 +1,27 @@
 {
-"guncelleme": "2026-12-16T10:52",
+"guncelleme": "2026-12-16T11:05",
 "koleksiyonlar": [
+{
+"id": "kulup-saati-16-aralik",
+"baslik": "Kulüp saati ders akışı · 16 Aralık",
+"seri": "Günlük plan",
+"tarih": "2026-12-16",
+"tur": "pdf",
+"durum": "Bugün",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQKuC921N3bEUmrVrpQqDqTM",
+"ogeler": [
+{
+"tip": "img",
+"src": "merkez/galeri/kulup-saati-16-aralik/01.jpg",
+"k": "merkez/galeri/kulup-saati-16-aralik/t01.jpg",
+"w": 368,
+"h": 1400,
+"ad": "Sayfa 1"
+}
+],
+"pdf": "merkez/galeri/kulup-saati-16-aralik/belge.pdf",
+"eklendi": "2026-12-16T11:04"
+},
 {
 "id": "gunluk-16-aralik",
 "baslik": "Bugün yapılacaklar · 16 Aralık",
