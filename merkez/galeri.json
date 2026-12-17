@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-17T07:42",
+"guncelleme": "2026-12-17T07:43",
 "koleksiyonlar": [
 {
 "id": "ogrenci-calisma-dosyalari",
@@ -53,29 +53,6 @@
 "eklendi": "2026-12-17T07:42"
 },
 {
-"id": "gunluk-plan-1216",
-"baslik": "16 Aralık günlük plan ve kulüp saati akışı",
-"seri": "Günlük plan",
-"tarih": "2026-12-16",
-"tur": "pdf",
-"durum": "Senin için",
-"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQKuC921N3bEUmrVrpQqDqTM",
-"drive": "https://drive.google.com/drive/folders/1gN68TTOitrxC3QT12pejckk5Wh55LiLK",
-"belgeler": [
-{
-"ad": "Bugün yapılacaklar",
-"url": "https://drive.google.com/file/d/10xNZVJftCPnzF-ngW1oK_UKAqQhdV7U6/view"
-},
-{
-"ad": "Kulüp saati ders akışı",
-"url": "https://drive.google.com/file/d/1eaybxD9M9IqP3V2qmh4iX_EH0RulOlJ0/view"
-}
-],
-"gizli": true,
-"ogeler": [],
-"eklendi": "2026-12-17T07:42"
-},
-{
 "id": "koridor-roportaji-1",
 "baslik": "Koridor Röportajı #1 · En büyük 3 hükümdar (v2)",
 "seri": "Koridor Röportajı",
@@ -83,16 +60,10 @@
 "tur": "video",
 "durum": "Yeni kurgu · Berke onayı bekliyor",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQEQeuXJuHay5o42fqL215B1",
+"drive": "https://drive.google.com/file/d/1ufDSdLkhdo1KKM7k9Kdt-tNFr5eJCJ4E/view",
+"gizli": true,
 "metin": "Instagram açıklaması\nKoridorda 9 öğrenciye tek soru sorduk: \"Sence Türk tarihinin en büyük 3 hükümdarı kim? Neden?\" 🎙️\n\nFatih Sultan Mehmed 6 oyla açık ara birinci! İkincilik için tam 6 isim berabere kaldı: Attila, Yıldırım Bayezid, II. Mahmud, Kanuni, Mete Han ve Cengiz Han.\n(Bir arkadaşımız Atatürk dedi; o bir hükümdar değil, Cumhuriyet'imizin kurucusu. Onu da saygıyla andık. 🇹🇷)\n\nBeraberliği sen boz: ikinci sırayı kim hak ediyor? Yorumlara harfini yaz (A-F)! 👇\n\nDijital Tarih ve Medya Kulübü\n\n\nMüzik: kulübe özel özgün beste (Neşeli Tempo).",
-"ogeler": [
-{
-"tip": "video",
-"src": "merkez/galeri/koridor-roportaji-1/01.mp4",
-"poster": "merkez/galeri/koridor-roportaji-1/p01.jpg",
-"k": "merkez/galeri/koridor-roportaji-1/t01.jpg",
-"ad": "koridor-roportaji-1-en-buyuk-3-hukumdar.mp4"
-}
-],
+"ogeler": [],
 "eklendi": "2026-12-16T16:22"
 },
 {
