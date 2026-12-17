@@ -1,18 +1,33 @@
 {
- "guncelleme": "2026-12-16T07:45:00+03:00",
- "mesaj": "Bugün kulüp saati: Kronika PDF'lerini dersten önce gönder. DTM Merkez yeni sürümle yayında.",
+ "guncelleme": "2026-12-17T07:45",
+ "mesaj": "Acil: Instagram Metricool'dan koptu. Dünkü Evliya Reel'i ve Tarihte Bu Hafta Instagram'a çıkamadı. Bu akşamki Kim Bu? için bugün yeniden bağla.",
  "metricool": {
   "ay": "Aralık",
-  "kullanilan": 14,
+  "kullanilan": 12,
   "sinir": 20
  },
  "kronika": {
   "sayi": "Sayı 1",
   "baslik": "İlk Anayasa, İlk Sayı",
   "yayin": "2027-01-20",
-  "siradaki": "16 Aralık: tanışma + Koridor Röportajı"
+  "siradaki": "23 Aralık: kapak önerileri, röportaj kişisi, araştırma konusu"
  },
  "bekleyen": [
+  {
+   "id": "instagram-baglan-1217",
+   "baslik": "Instagram'ı Metricool'a yeniden bağla",
+   "aciklama": "Instagram bağlantısı koptu; dün 2 paylaşım çıkamadı. Bağlayınca bu akşam 19.00'daki Kim Bu? ve sonraki tüm Instagram paylaşımları normal çıkar. Bitince Claude kaçanları yeniden planlar.",
+   "son": "2026-12-17",
+   "komut": "durum",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
+   "dosyalar": [
+    {
+     "ad": "Metricool bağlantılar sayfası",
+     "url": "https://app.metricool.com/brands/connections?blogId=7503631",
+     "tip": "link"
+    }
+   ]
+  },
   {
    "id": "site-yayin",
    "baslik": "Kulüp sitesini yayınla",
@@ -44,59 +59,10 @@
    ]
   },
   {
-   "id": "kronika-pdf-1216",
-   "baslik": "Kronika görevlerini öğrencilere gönder",
-   "aciklama": "Kulüp saatinden önce her öğrenciye kendi PDF'ini WhatsApp'tan at. PDF'ler aşağıda; dokununca açılır, oradan paylaşabilirsin.",
-   "son": "2026-12-16",
-   "komut": "kronika-pdf",
-   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
-   "dosyalar": [
-    {
-     "ad": "Kamera · Genel Yayın Yönetmeni",
-     "url": "https://drive.google.com/file/d/1uE7PSXB4ptpcw9-dVPbar3SfpA92fOxc/view",
-     "tip": "pdf"
-    },
-    {
-     "ad": "Muhabir",
-     "url": "https://drive.google.com/file/d/1E3A3d7VgA08aX24EzAw8XdG6AYs6Uijw/view",
-     "tip": "pdf"
-    },
-    {
-     "ad": "Çetele",
-     "url": "https://drive.google.com/file/d/161pMKY8FIhcYUoyrrr0wFE4r8Yby4KUd/view",
-     "tip": "pdf"
-    },
-    {
-     "ad": "İzin listesi",
-     "url": "https://drive.google.com/file/d/1aXa3JlVxwFwLl-eceumzitnqX9N8aGOV/view",
-     "tip": "pdf"
-    },
-    {
-     "ad": "Bu haftanın tüm PDF'leri (klasör)",
-     "url": "https://drive.google.com/drive/folders/1hpxg7GVxfPWxyBtctEeceT1iB23PiwDY",
-     "tip": "klasor"
-    },
-    {
-     "ad": "Etkileşimli görev formu",
-     "url": "https://claude.ai/artifact/Gnp9j2kT4KnEbcK7i32Dct",
-     "tip": "link"
-    }
-   ],
-   "mesaj": "Merhaba! Kronika'da bu haftaki görevin ekteki PDF'te. Yarın kulüp saatinde başlıyoruz. Bitirince PDF'in sonundaki kalıbı doldurup bana WhatsApp'tan yaz. Berke Hoca"
-  },
-  {
-   "id": "klipler-1217",
-   "baslik": "Çekilen klipleri Claude'a gönder",
-   "aciklama": "Koridor Röportajı klipleri ve Tarih Molası #2 çekimi gelince Claude'a at; kurgulayıp planlasın.",
-   "son": "2026-12-17",
-   "komut": "klip",
-   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T"
-  },
-  {
    "id": "youtube-devam-1216",
    "baslik": "YouTube serisine devam ettir",
    "aciklama": "10. sınıf 1. ünite yayında. Sıradaki iki video hazır; yüklenmesi için bilgisayarda Chrome açık olsun, sonra Claude'daki işe 'devam' yaz.",
-   "son": "2026-12-16",
+   "son": "2026-12-17",
    "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQPZHV9QmJjVqmq38Lu3oYtc",
    "dosyalar": [
     {
@@ -115,33 +81,24 @@
      "tip": "link"
     }
    ]
+  },
+  {
+   "id": "koridor-reel-onay",
+   "baslik": "Koridor Röportajı Reel'ine bak",
+   "aciklama": "9 öğrencinin olduğu ilk Koridor Röportajı Metricool'da taslak olarak 22 Aralık 19.00'a hazır. Bakıp onay verirsen yayına alınır.",
+   "son": "2026-12-21",
+   "komut": "durum",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQEQeuXJuHay5o42fqL215B1",
+   "dosyalar": [
+    {
+     "ad": "Videoyu izle (Drive)",
+     "url": "https://drive.google.com/file/d/1ufDSdLkhdo1KKM7k9Kdt-tNFr5eJCJ4E/view",
+     "tip": "link"
+    }
+   ]
   }
  ],
  "yaklasan": [
-  {
-   "t": "2026-12-16T19:00",
-   "baslik": "Hayali Röportaj · Evliya Çelebi",
-   "tur": "reel",
-   "video": "https://static.metricool.com/planner/202612/7503631-file-6928225451253422690.mp4",
-   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
-   "metin": "Kronika muhabirimiz 17. yüzyıla gitti ve Evliya Çelebi'ye 6 soru sordu! Instagram Reels + YouTube Shorts."
-  },
-  {
-   "t": "2026-12-16T20:30",
-   "baslik": "Tarihte Bu Hafta · 14–20 Aralık",
-   "tur": "ig",
-   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
-   "medya": [
-    "https://static.metricool.com/planner/202612/7503631-file-9972366280673300808.jpeg",
-    "https://static.metricool.com/planner/202612/7503631-file-18125532349430988587.jpeg",
-    "https://static.metricool.com/planner/202612/7503631-file-12802674866358054967.jpeg",
-    "https://static.metricool.com/planner/202612/7503631-file-6142225940087199858.jpeg",
-    "https://static.metricool.com/planner/202612/7503631-file-5710733535619294198.jpeg",
-    "https://static.metricool.com/planner/202612/7503631-file-12070721765826969069.jpeg",
-    "https://static.metricool.com/planner/202612/7503631-file-7447459177493000564.jpeg"
-   ],
-   "metin": "Amundsen, Boston Çay Partisi, Şeb-i Arûs, Verdun, Anafartalar tahliyesi..."
-  },
   {
    "t": "2026-12-17T19:00",
    "baslik": "Kim Bu? #1 · Halide Edib",
@@ -230,6 +187,13 @@
    "metin": "Sarıkamış, Kanun-i Esasi, Mustafa Kemal Ankara'da..."
   },
   {
+   "t": "2026-12-22T19:00",
+   "baslik": "Koridor Röportajı 1 (taslak, onay bekliyor)",
+   "tur": "reel",
+   "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQEQeuXJuHay5o42fqL215B1",
+   "video": "https://static.metricool.com/planner/202612/7503631-file-3763316128657027901.mp4"
+  },
+  {
    "t": "2026-12-23T19:00",
    "baslik": "TYT Rota · 5. ünite",
    "tur": "ig",
@@ -257,12 +221,12 @@
   {
    "ad": "Kronika sistemi",
    "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
-   "durum": "Senden yayın seçimi bekliyor"
+   "durum": "Görevler gönderildi · sıradaki 23 Aralık"
   },
   {
    "ad": "Paylaşım akışı (TBH, TYT Rota)",
    "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQCdFS5YoMyyPdCUKyVffgxw",
-   "durum": "Kendi işliyor · Pazartesi 10.13"
+   "durum": "Instagram bağlantısı koptu · yeniden bağla"
   },
   {
    "ad": "Hızlı seriler ve site güncellemesi",
@@ -272,7 +236,7 @@
   {
    "ad": "Röportaj ve kulüp videoları",
    "url": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQV8vaeeC4APe3FZE7ctPH3T",
-   "durum": "Senden klip bekliyor"
+   "durum": "Koridor Röportajı 1 kurgulandı · onay bekliyor"
   },
   {
    "ad": "YouTube sınıf sınıf seri",

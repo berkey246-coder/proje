@@ -1,6 +1,80 @@
 {
-"guncelleme": "2026-12-16T17:03",
+"guncelleme": "2026-12-17T07:42",
 "koleksiyonlar": [
+{
+"id": "ogrenci-calisma-dosyalari",
+"baslik": "Öğrenci çalışma dosyaları",
+"seri": "Kulüp",
+"tarih": "2026-12-16",
+"tur": "pdf",
+"durum": "9 öğrenci",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
+"drive": "https://drive.google.com/drive/folders/1qTnF5C7vGQrM-FhjaAqu6wY0zc_jllrE",
+"belgeler": [
+{
+"ad": "Ahmet",
+"url": "https://drive.google.com/file/d/1QKYRuCRlB_ukjn4O3kNVdUJlX79lh68V/view"
+},
+{
+"ad": "Ali Berat",
+"url": "https://drive.google.com/file/d/1u8eIz0iG3yCnwa_OCDHLlesUQfxw22_q/view"
+},
+{
+"ad": "Begüm",
+"url": "https://drive.google.com/file/d/1CnSEax4_n135HTk3Pz1iA-eh26eBDrMX/view"
+},
+{
+"ad": "Buğlem",
+"url": "https://drive.google.com/file/d/13_4pGJbj_BWsSsoHQ7E5e3vkJwmQBk2E/view"
+},
+{
+"ad": "Burak",
+"url": "https://drive.google.com/file/d/1ND0OTELURZV_XjYUJnmmALX723OXNV8_/view"
+},
+{
+"ad": "Enver",
+"url": "https://drive.google.com/file/d/1t07VousdljA4iM9O-xDRfXcyPa8O1mxE/view"
+},
+{
+"ad": "Mehmet Kerem",
+"url": "https://drive.google.com/file/d/1nWqiOK23lrua8WkSQYtC9ktnm14Mmwsm/view"
+},
+{
+"ad": "Mercan",
+"url": "https://drive.google.com/file/d/1rv8ifcILLQH9rBKKwSoAe9GzbFSuVQjW/view"
+},
+{
+"ad": "Nisa",
+"url": "https://drive.google.com/file/d/14-q9viANPe_YP2enmNW7yl8hD5aL9Ov2/view"
+}
+],
+"gizli": true,
+"ogeler": [],
+"eklendi": "2026-12-17T07:42"
+},
+{
+"id": "gunluk-plan-1216",
+"baslik": "16 Aralık günlük plan ve kulüp saati akışı",
+"seri": "Günlük plan",
+"tarih": "2026-12-16",
+"tur": "pdf",
+"durum": "Senin için",
+"proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQKuC921N3bEUmrVrpQqDqTM",
+"drive": "https://drive.google.com/drive/folders/1gN68TTOitrxC3QT12pejckk5Wh55LiLK",
+"belgeler": [
+{
+"ad": "Bugün yapılacaklar",
+"url": "https://drive.google.com/file/d/10xNZVJftCPnzF-ngW1oK_UKAqQhdV7U6/view"
+},
+{
+"ad": "Kulüp saati ders akışı",
+"url": "https://drive.google.com/file/d/1eaybxD9M9IqP3V2qmh4iX_EH0RulOlJ0/view"
+}
+],
+"gizli": true,
+"ogeler": [],
+"eklendi": "2026-12-17T07:42"
+},
 {
 "id": "koridor-roportaji-1",
 "baslik": "Koridor Röportajı #1 · En büyük 3 hükümdar (v2)",
@@ -314,13 +388,59 @@
 },
 {
 "id": "kronika-haftalik-1216",
-"baslik": "Kronika · 16 Aralık öğrenci görevleri",
+"baslik": "Kronika · 16 Aralık görevleri ve rehberler",
 "seri": "Kronika",
 "tarih": "2026-12-16",
 "tur": "pdf",
-"durum": "Bugün öğrencilere gönder",
+"durum": "9 öğrenci · gönderildi",
 "proje": "https://claude.ai/code/project/chan_01MiMvYmJxo7iykXRNVC35vQ?thread=cmsg_01MiMvYmJxo7iykXRNVC35vQ76vy5aajVqvqNcmXnQMDEj",
-"drive": "https://drive.google.com/drive/folders/1hpxg7GVxfPWxyBtctEeceT1iB23PiwDY",
+"drive": "https://drive.google.com/drive/folders/1aALt5nDupTC2zGXlXr78qXEwbwIMUQIo",
+"belgeler": [
+{
+"ad": "Ahmet",
+"url": "https://drive.google.com/file/d/1vqidualAcAEMGcK8fcPrK0XHOf4JLrsF/view"
+},
+{
+"ad": "Ali Berat",
+"url": "https://drive.google.com/file/d/1B7mfwuYq4Veg85PNq9tLskTtjFZ29jPk/view"
+},
+{
+"ad": "Begüm",
+"url": "https://drive.google.com/file/d/1_TJDb31lHUcfiEUmH2jl7Z56EV1Dfw_5/view"
+},
+{
+"ad": "Buğlem",
+"url": "https://drive.google.com/file/d/1eAq-fB_Xqr0AZv3jgw-H2-owuvcwh9lI/view"
+},
+{
+"ad": "Burak",
+"url": "https://drive.google.com/file/d/1Xhf_E6dewQT3LanOSyQM3t3Et184_J6z/view"
+},
+{
+"ad": "Enver",
+"url": "https://drive.google.com/file/d/1hbVWM2tETHyPhc-gDCrh7ydKv-ZCYq1N/view"
+},
+{
+"ad": "Mercan",
+"url": "https://drive.google.com/file/d/1UyATMXV8C6bhJwlYL1x71CN4eN_JjGaE/view"
+},
+{
+"ad": "Nisa",
+"url": "https://drive.google.com/file/d/1g6bmYVH43hSxTKO2bMkxc9CDncFoXBUT/view"
+},
+{
+"ad": "Muhabir rehberi (Nisa)",
+"url": "https://drive.google.com/file/d/1e7hQ_ZBCWrT2FFcGepv9j1DlSrLXfNLr/view"
+},
+{
+"ad": "Video çekim rehberi (Enver)",
+"url": "https://drive.google.com/file/d/1V94TgFsg44lyo9pjSUwywZJWArE9B1Fi/view"
+},
+{
+"ad": "Çekim panosu",
+"url": "https://drive.google.com/file/d/1Dd73vRw2I_N0ifqQLvim0F5GNB_L1zga/view"
+}
+],
 "gizli": true,
 "ogeler": [],
 "eklendi": "2026-12-16T10:25"

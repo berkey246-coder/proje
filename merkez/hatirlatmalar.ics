@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:kronika-pdf@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20261222T193000
 DURATION:PT20M
 SUMMARY:DTM · Kronika PDF'lerini gönder
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cevaplar@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20261216T170000
 DURATION:PT20M
 SUMMARY:DTM · Öğrenci cevaplarını Claude'a ilet
@@ -50,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ozet@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20261221T091500
 DURATION:PT20M
 SUMMARY:DTM · Haftalık özet geldi
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:site@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20270104T180000
 DURATION:PT20M
 SUMMARY:DTM · Kulüp sitesini yayınla
@@ -81,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bulten@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20261228T180000
 DURATION:PT20M
 SUMMARY:DTM · Bülten mailini onayla
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kronika-sayi@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20270120T090000
 DURATION:PT20M
 SUMMARY:KRONİKA Sayı 1 yayında
@@ -111,8 +111,25 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:b-d6c22c6637@dtm-merkez
+DTSTAMP:20261217T044236Z
+DTSTART;TZID=Europe/Istanbul:20261217T083000
+DURATION:PT20M
+SUMMARY:DTM · Instagram'ı Metricool'a yeniden bağla
+DESCRIPTION:Instagram bağlantısı koptu\; dün 2 paylaşım çıkamadı
+ . Bağlayınca bu akşam 19.00'daki Kim Bu? ve sonraki tüm Instagram pay
+ laşımları normal çıkar. Bitince Claude kaçanları yeniden planlar.\
+ nAç: https://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Instagram'ı Metricool'a yeniden bağla
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b-ba817447e2@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20261216T083000
 DURATION:PT20M
 SUMMARY:DTM · Kulüp sitesini yayınla
@@ -128,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-d214b782c0@dtm-merkez
-DTSTAMP:20261216T054032Z
+DTSTAMP:20261217T044236Z
 DTSTART;TZID=Europe/Istanbul:20261216T083000
 DURATION:PT20M
 SUMMARY:DTM · Kronika sitesini yayınla
@@ -143,41 +160,9 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b-51fbec6c84@dtm-merkez
-DTSTAMP:20261216T054032Z
-DTSTART;TZID=Europe/Istanbul:20261216T083000
-DURATION:PT20M
-SUMMARY:DTM · Kronika görevlerini öğrencilere gönder
-DESCRIPTION:Kulüp saatinden önce her öğrenciye kendi PDF'ini WhatsApp
- 'tan at. PDF'ler aşağıda\; dokununca açılır\, oradan paylaşabilirs
- in.\nAç: https://dtm-merkez.netlify.app/
-URL:https://dtm-merkez.netlify.app/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:DTM · Kronika görevlerini öğrencilere gönder
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b-8adc7c8dbb@dtm-merkez
-DTSTAMP:20261216T054032Z
-DTSTART;TZID=Europe/Istanbul:20261217T083000
-DURATION:PT20M
-SUMMARY:DTM · Çekilen klipleri Claude'a gönder
-DESCRIPTION:Koridor Röportajı klipleri ve Tarih Molası #2 çekimi geli
- nce Claude'a at\; kurgulayıp planlasın.\nAç: https://dtm-merkez.netlif
- y.app/
-URL:https://dtm-merkez.netlify.app/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:DTM · Çekilen klipleri Claude'a gönder
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b-a08430054f@dtm-merkez
-DTSTAMP:20261216T054032Z
-DTSTART;TZID=Europe/Istanbul:20261216T083000
+DTSTAMP:20261217T044236Z
+DTSTART;TZID=Europe/Istanbul:20261217T083000
 DURATION:PT20M
 SUMMARY:DTM · YouTube serisine devam ettir
 DESCRIPTION:10. sınıf 1. ünite yayında. Sıradaki iki video hazır\; 
@@ -187,6 +172,22 @@ URL:https://dtm-merkez.netlify.app/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:DTM · YouTube serisine devam ettir
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-d3f85f4ac3@dtm-merkez
+DTSTAMP:20261217T044236Z
+DTSTART;TZID=Europe/Istanbul:20261221T083000
+DURATION:PT20M
+SUMMARY:DTM · Koridor Röportajı Reel'ine bak
+DESCRIPTION:9 öğrencinin olduğu ilk Koridor Röportajı Metricool'da t
+ aslak olarak 22 Aralık 19.00'a hazır. Bakıp onay verirsen yayına alı
+ nır.\nAç: https://dtm-merkez.netlify.app/
+URL:https://dtm-merkez.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DTM · Koridor Röportajı Reel'ine bak
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT

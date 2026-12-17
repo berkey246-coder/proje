@@ -216,7 +216,7 @@ section{margin-top:34px}
 .vw-s::-webkit-scrollbar{display:none}
 .vw-s>div{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:0 6px}
 .vw-s img,.vw-s video{max-width:100%;max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px);border-radius:10px;object-fit:contain;background:#000}
-.vw-lock{max-width:340px;text-align:center;padding:20px}.vw-lock p{color:var(--mute)}
+.vw-lock{max-width:340px;width:100%;text-align:center;padding:20px;max-height:calc(100dvh - 230px);overflow:auto}.vw-lock p{color:var(--mute)}
 .vw-dots{text-align:center;font-size:13px;color:var(--mute);padding:6px}
 .vw-b{display:flex;gap:8px;overflow-x:auto;padding:6px 14px calc(var(--safe-b) + 14px)}
 .vw-b .btn{flex:none;min-height:46px;font-size:15px;padding:0 16px}
@@ -527,7 +527,7 @@ function openGal(id,start){
  $('vwT').textContent=k.baslik;$('vwD').textContent=[k.seri,k.durum].filter(Boolean).join(' · ');
  const O=k.ogeler||[];
  $('vwS').innerHTML=(O.length?O.map((o,i)=>'<div>'+(o.tip==='video'?'<video src="'+esc(U(o.src))+'" poster="'+esc(U(o.poster||o.k))+'" controls playsinline preload="none"></video>':'<img src="'+esc(U(o.src))+'" alt="'+esc(o.ad||'')+'" loading="'+(i<2?'eager':'lazy')+'">')+'</div>').join(''):'')+
-  (k.gizli?'<div><div class="vw-lock"><div style="font-size:48px">🔒</div><h3>Özel belge</h3><p>İçinde öğrenci adları olduğu için herkese açık yere konmadı. Senin Google Drive\'ında duruyor.</p>'+(k.drive?'<a class="btn" href="'+esc(k.drive)+'" target="_blank" rel="noopener">Drive\'da aç</a>':'')+'</div></div>':'');
+  (k.gizli?'<div><div class="vw-lock"><div style="font-size:48px">🔒</div><h3>Özel belge</h3><p>İçinde öğrenci adları olduğu için herkese açık yere konmadı. Senin Google Drive\'ında duruyor.</p>'+(k.belgeler&&k.belgeler.length?'<div style="display:grid;gap:8px;margin-top:10px">'+k.belgeler.map(b=>'<a class="btn g" style="justify-content:center" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.ad)+'</a>').join('')+'</div>':(k.drive?'<a class="btn" href="'+esc(k.drive)+'" target="_blank" rel="noopener">Drive\'da aç</a>':''))+'</div></div>':'');
  const total=O.length+(k.gizli?1:0);
  const upd=()=>{const i=Math.round($('vwS').scrollLeft/$('vwS').clientWidth);$('vwN').textContent=total>1?(i+1)+' / '+total:''};
  $('vwS').onscroll=()=>{clearTimeout(upd.h);upd.h=setTimeout(upd,60)};
